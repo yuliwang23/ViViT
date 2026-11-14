@@ -1,0 +1,8 @@
+1. 原始 logits／encoder 輸入專用匯出腳本，特別是 ViViT_Output、encoder_block_in、layer_norm_input。
+2. 同一 sample ID 的歷史原始 tensor 配對；shape、排列及匯出檔名規則均無法實證。
+3. checkpoint_114001、checkpoint_mhl 的現存實體、大小、SHA-256 與原始下載紀錄。
+4. 產生 checkpoint_114001 的 train_0301_5 精確訓練 config／完整來源鏈。
+5. Table 1 對應的 FP32／Static INT8／Dynamic INT8 三組評估腳本、設定、執行命令與結果 logs。
+6. 實際使用的完整 class-index mapping kinetics_400_labels.csv 及測試標籤清單 output.csv。
+7. experiments/vivit_dynamic_int8_exact_gelu_20261019（/user 與 /users 均未找到）、latest_run.txt 及該次 inference.log。
+8. scenic-vivit/train/train_0317_2/QAT_config_0317_2.py、train/train_0312_1/my_config_0312.py（只有命令引用）。

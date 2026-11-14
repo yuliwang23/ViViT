@@ -1,0 +1,261 @@
+ViViT\host\main.cpp:753:// TODO: modify to load weight from quantized model
+ViViT\host\main.cpp:1697:    // TODO: Wk_Linear_Packed.. transpose at first
+ViViT\host\main.cpp:1939:    // TODO: fix here
+ViViT\reproduction\README.md:33:v3 computes raw logits through `flax_model.apply()`, applies softmax and writes prediction CSV output. The original raw-logits and internal encoder-input exporter remains TODO. Paired tensor samples and their sample IDs remain TODO.
+ViViT\reproduction\README.md:39:The upstream ViViT README lists an official Kinetics-400 ViViT-B/16x2 FE checkpoint URL. The original download source, training history and hash of the checkpoint used here remain TODO. Establishing its relationship to the model-zoo checkpoint requires additional evidence.
+ViViT\reproduction\README.md:55:The original tensor exporter, paired raw logits and encoder inputs, checkpoint binaries and complete class-index/ground-truth mapping remain TODO. Historical checkpoint paths and unsuccessful location checks are recorded in [checkpoint_locations.json](workstation-followup/evidence/checkpoint_locations.json).
+ViViT\reproduction\README.md:61:| `record/train_0309_1.log` | Records restore from `/user/undergraduate/rjchen25/share/checkpoint_114001`; traceback includes `vivit_4` and Python 3.12 | Checkpoint provenance, identity across historical paths and exact producing config remain TODO |
+ViViT\reproduction\README.md:62:| Local paper draft `asp_reference.txt` | Reports 71.33 / 68.72 / 71.19 / 70.19% and describes fixed versus per-token scales and exact versus approximate GELU | Corresponding evaluation scripts, calibration settings and complete experiment logs remain TODO |
+ViViT\README.md:49:The collected [Scenic inference sources](reproduction/README.md) compute FP32 logits and save prediction CSVs. The original raw-logits and encoder-block-input export script remains TODO. The snapshot records origin `rickyC3/scenic-vivit`, base commit `8b3507090b52c182d5928103b7941415a8d5d8c8` and local modifications. Its historical log records restoration of `checkpoint_114001`. The checkpoint binary and verified original source remain TODO.
+ViViT\README.md:51:Kinetics-400 Top-1 accuracy requires evaluation against ground-truth labels. The collected FP32 inference script includes prediction and accuracy-summary code. The exact Table 1 evaluation procedure, dataset/label mapping, full results and software baseline implementations remain TODO. The host agreement rate measures agreement with FP32 logits.
+ViViT\README.md:53:The [follow-up workstation evidence](reproduction/README.md#follow-up-workstation-evidence) includes training configs, QWIX INT8 QAT code, historical training/checkpoint logs and a local paper draft reporting the Table 1 values. Connecting the collected runs and QAT code to the paper's FP32 / Static INT8 / Dynamic INT8 results remains TODO.
+ViViT\README.md:57:`params/` contains 575 files: 537 runtime parameter files and 38 other tensor fixtures. The supplied size estimate is approximately 1.9 GB; this checkout totals 1,100,334,775 bytes (approximately 1.10 GB). The scope of the size difference remains TODO. Acquisition/hosting method: TODO.
+ViViT\README.md:61:Tool versions: Vitis 2023.2, Vivado 2023.2, and XRT 2023.2. Source dependencies include Vitis HLS headers, OpenCL/Xilinx host headers, POSIX facilities, and OpenMP. Compiler version and installation instructions: TODO.
+ViViT\README.md:71:Obtaining the external Vitis projects: TODO. External project source references must correspond to the repository paths above.
+ViViT\README.md:161:| Table 1 | selected host/kernels; CPU temporal and output head; Scenic inference/training sources, QWIX QAT logs and local paper draft | TODO: link paper values to exact evaluation runs, calibration settings, dataset/label mapping and Static/Dynamic baselines |
+ViViT\README.md:162:| Table 2 | selected six-instance host and U280 placement/HBM config | TODO: other experiment configurations and measured logs |
+ViViT\README.md:164:| Fig. 4 | selected placement constraints | TODO: original post-route image/checkpoint |
+ViViT\README.md:166:Original measurement logs and reproduction artifacts: TODO.
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:69:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:154:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:162://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:304://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:391:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:569:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1011:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1149:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1176:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1548:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1549:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1641:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1643:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV5.cpp:1858:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:69:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:154:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:162://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:215://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:285:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:461:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:903:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1034:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1061:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1420:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1421:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1513:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1515:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\old_version\host_Q_head_debugV4.cpp:1729:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:716:    // TODO: add advanced semantics?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:741:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:1044:    // TODO: fix the code location of record host time
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:1089:        // TODO: useless?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:1115:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:1225:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV7.cpp:1334:            // TODO: data race with LayerNorm&Linear_fuse weight ?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:65:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:214:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:222://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:364://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:451:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:629:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:1291:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:1318:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:1864:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:1865:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\host_Q_head_debugV6.cpp:1984:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:65:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:187:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:195://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:277://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:311:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:404:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:841:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:975:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:1002:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:1354:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:1355:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\host_quant_debug_version.cpp:1788:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:69:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:154:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:162://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:214://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:284:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:461:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:903:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1034:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1061:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1420:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1421:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1513:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1515:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV4_ori.cpp:1729:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:69:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:154:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:162://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:213://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:283:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:460:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:898:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1029:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1056:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1415:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1416:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1491:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1493:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV3.cpp:1720:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:69:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:154:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:162://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:213://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:283:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:460:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:898:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1029:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1056:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1415:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1416:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1491:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1493:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_Q_head_debugV2.cpp:1720:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:65:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:150:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:158://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:240://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:274:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:367:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:804:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:938:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:965:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:1318:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:1319:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:1411:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:1413:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head_debugging.cpp:1671:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:65:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:150:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:158://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:199://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:225:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:317:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:754:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:883:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:910:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1259:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1260:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1334:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1336:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1468:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant_parallel_head.cpp:1479:            // TODO: check host opertation to single frame
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:65:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:150:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:158://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:198://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:221:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:307:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:744:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_quant.cpp:893:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:68:// TODO: modify to load weight from quantized model
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:153:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:161://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:302://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:389:// TODO: delete this?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:565:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1006:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1142:    // TODO: change input X file
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1169:// TODO: Add mlp weights and bias buffer
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1535:                // TODO: FLAG is right?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1536:                // TODO: QKV can be set as INT? (right now is FLOAT)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1627:            // move LayerNorm Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1629:            // move Attention Output buffer to Device (TODO: is it useless?)
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host_optimized_v5.cpp:1891:            // TODO: is it useless?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:62:// TODO: modify to load weight from quantized model, such as .bin
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:105:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:113://  TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:153://  TODO: not implement here?
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:161:// TODO: not implement here
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:586:    // TODO: Add mlp kernel
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\host.cpp:719:// TODO: Add mlp weights and bias buffer
+ViViT\archive\experimental\mlp\software\tensor_ops_software.cpp:70:    using std::exp; // TODO: change into hls::exp
+ViViT\archive\experimental\mlp\software\tensor_ops_software.cpp:134:// TODO: sigmoid use LUT
+ViViT\archive\legacy_versions\spatial_encoder\deprecated\deprecated.cpp:26:// TODO: not implement here, not used?
+ViViT\archive\legacy_versions\residual\host_envs\host.cpp:263:    // [TODO] Random init A_in, B_in
+ViViT\archive\legacy_versions\residual\host_envs\host.cpp:271:    // [TODO] Zero init C_hout, C_sout
+ViViT\archive\legacy_versions\residual\host_envs\host.cpp:440:    // [TODO] Compare HW output vs golden: 計算最大誤差、平均誤差，並列出差異最大的前 10 筆
+ViViT\archive\experimental\testbench\softmax_test.cpp:17:    using std::exp; // TODO: change into hls::exp
+ViViT\MIGRATION.md:67:12 necessary include/editor-path occurrences were changed; the table above enumerates each. Known header issues remain unchanged. Run and ViViT_Output semantics remain TODO.
+
+README follow-up items moved on 2026-11-14
+
+ViViT/README.md (before README cleanup, line 49): The collected [Scenic inference sources](reproduction/README.md) compute FP32 logits and save prediction CSVs. The original raw-logits and encoder-block-input export script remains TODO. The snapshot records origin `rickyC3/scenic-vivit`, base commit `8b3507090b52c182d5928103b7941415a8d5d8c8` and local modifications. Its historical log records restoration of `checkpoint_114001`. The checkpoint binary and verified original source remain TODO.
+
+ViViT/README.md (before README cleanup, line 51): Kinetics-400 Top-1 accuracy requires evaluation against ground-truth labels. The collected FP32 inference script includes prediction and accuracy-summary code. The exact Table 1 evaluation procedure, dataset/label mapping, full results and software baseline implementations remain TODO. The host agreement rate measures agreement with FP32 logits.
+
+ViViT/README.md (before README cleanup, line 53): The [follow-up workstation evidence](reproduction/README.md#follow-up-workstation-evidence) includes training configs, QWIX INT8 QAT code, historical training/checkpoint logs and a local paper draft reporting the Table 1 values. Connecting the collected runs and QAT code to the paper's FP32 / Static INT8 / Dynamic INT8 results remains TODO.
+
+ViViT/README.md (before README cleanup, line 57): `params/` contains 575 files: 537 runtime parameter files and 38 other tensor fixtures. The supplied size estimate is approximately 1.9 GB; this checkout totals 1,100,334,775 bytes (approximately 1.10 GB). The scope of the size difference remains TODO. Acquisition/hosting method: TODO.
+
+ViViT/README.md (before README cleanup, line 61): Tool versions: Vitis 2023.2, Vivado 2023.2, and XRT 2023.2. Source dependencies include Vitis HLS headers, OpenCL/Xilinx host headers, POSIX facilities, and OpenMP. Compiler version and installation instructions: TODO.
+
+ViViT/README.md (before README cleanup, line 71): Obtaining the external Vitis projects: TODO. External project source references must correspond to the repository paths above.
+
+ViViT/README.md (before README cleanup, line 90): The run command uses `xilinx_u280_gen3x16_xdma_base_1`; the link configuration uses `xilinx_u280_gen3x16_xdma_1_202211_1`. These are distinct supplied identifiers. The build uses `spatial_v3`, while the supplied executable path uses `spatial_v2`. Compatibility and execution in the external environment have not been verified here.
+
+ViViT/README.md (before README cleanup, line 98): - Host model and batch-export paths remain environment-specific. The collected Scenic sources have an unverified runtime environment and lack the original tensor exporter, checkpoint and complete software baselines.
+
+ViViT/README.md (before README cleanup, line 106): The following results are **as reported in the paper** and have not yet been reproduced from this repository. See [Inputs and software scope](#inputs-and-software-scope) for the distinction between the host's success rate and Top-1 accuracy.
+
+ViViT/README.md (before README cleanup, line 127): The following values and reference numbers are transcribed from the author-provided paper table. They have not been independently reproduced here.
+
+ViViT/README.md (before README cleanup, line 147): The supplied frequency row contains `150`, `150`, and `121.5–234.3` MHz, but the pasted text does not preserve their column alignment. The frequency-to-platform mapping needs confirmation from the original table before inclusion.
+
+ViViT/README.md (before README cleanup, line 161): | Table 1 | selected host/kernels; CPU temporal and output head; Scenic inference/training sources, QWIX QAT logs and local paper draft | TODO: link paper values to exact evaluation runs, calibration settings, dataset/label mapping and Static/Dynamic baselines |
+
+ViViT/README.md (before README cleanup, line 162): | Table 2 | selected six-instance host and U280 placement/HBM config | TODO: other experiment configurations and measured logs |
+
+ViViT/README.md (before README cleanup, line 163): | Table 3 | comparison values, calculation formula and cited sources listed above | frequency-column alignment needs confirmation; GPU benchmark setup/logs and calculation scripts are not supplied |
+
+ViViT/README.md (before README cleanup, line 164): | Fig. 4 | selected placement constraints | TODO: original post-route image/checkpoint |
+
+ViViT/README.md (before README cleanup, line 166): Original measurement logs and reproduction artifacts: TODO.
+
+ViViT/README.md (before README cleanup, line 205): Author markers (* and †) are retained from the supplied author block; their definitions were not supplied.
+
+ViViT/reproduction/README.md (before README cleanup, line 31): v3 defines its config in `main()`. It uses `vivit_classification`, `factorized_encoder`, hidden size 768, 12 spatial layers and 12 temporal layers, 12 heads, MLP dimension 3072, token classification, 400 output classes and float32. Its default video input is 32 frames at 224 × 224, with patch size `(16, 16, 2)`. Temporal tubelet embedding therefore yields 16 time positions, consistent in dimension with the FPGA's 16 spatial frame inputs. Export parity requires verifying preprocessing, positional embeddings, class tokens, tensor order and the precise encoder-block boundary against host fixtures.
+
+ViViT/reproduction/README.md (before README cleanup, line 33): v3 computes raw logits through `flax_model.apply()`, applies softmax and writes prediction CSV output. The original raw-logits and internal encoder-input exporter remains TODO. Paired tensor samples and their sample IDs remain TODO.
+
+ViViT/reproduction/README.md (before README cleanup, line 37): The supplied log records restoration of `/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001` and successful extraction of parameters and model state. The checkpoint binary is currently unavailable. v2 references `/users/undergraduate/rjchen25/share/checkpoint_mhl`. The collection notes report that the accessible root is `/user/`, with the historical `/users/` paths unavailable.
+
+ViViT/reproduction/README.md (before README cleanup, line 39): The upstream ViViT README lists an official Kinetics-400 ViViT-B/16x2 FE checkpoint URL. The original download source, training history and hash of the checkpoint used here remain TODO. Establishing its relationship to the model-zoo checkpoint requires additional evidence.
+
+ViViT/reproduction/README.md (before README cleanup, line 43): `environment.yml` records `vivit_4`, Python 3.12.12, JAX/jaxlib 0.9.0.1, Flax 0.12.3 and CUDA 12 JAX packages. Collection notes report that this environment directory is unavailable and only `vivit` was visible. Its relationship to the historical log remains unverified. v3 imports `ffmpeg`, while `ffmpeg-python` is absent from the supplied environment specification.
+
+ViViT/reproduction/README.md (before README cleanup, line 45): Import validation covered archive paths, supplied checksums and Python syntax. Runtime inference, dependency installation, checkpoint restoration and reproduction of paper accuracy remain unverified. The supplied log ends near inference startup. Reproducing Table 1 still requires the ground-truth dataset mapping, evaluation protocol, complete results and Static INT8 / Dynamic INT8 baseline implementations.
+
+ViViT/reproduction/README.md (before README cleanup, line 55): The original tensor exporter, paired raw logits and encoder inputs, checkpoint binaries and complete class-index/ground-truth mapping remain TODO. Historical checkpoint paths and unsuccessful location checks are recorded in [checkpoint_locations.json](workstation-followup/evidence/checkpoint_locations.json).
+
+ViViT/reproduction/README.md (before README cleanup, line 59): | `scenic/train_lib/ricky_trainer.py` and `ricky_trainer_v2.py` beneath the follow-up Scenic tree | QWIX rules enable INT8 weights and activations when `QT_type` is `QAT`; training logs record QWIX rule matches | Exact QAT run configs and relationship to Table 1 Static/Dynamic evaluation remain unverified |
+
+ViViT/reproduction/README.md (before README cleanup, line 60): | `scenic/projects/vivit/qwix_quantization.py` | Imports QWIX and performs float32 inference | Quantization execution is unverified for this script |
+
+ViViT/reproduction/README.md (before README cleanup, line 61): | `record/train_0309_1.log` | Records restore from `/user/undergraduate/rjchen25/share/checkpoint_114001`; traceback includes `vivit_4` and Python 3.12 | Checkpoint provenance, identity across historical paths and exact producing config remain TODO |
+
+ViViT/reproduction/README.md (before README cleanup, line 62): | Local paper draft `asp_reference.txt` | Reports 71.33 / 68.72 / 71.19 / 70.19% and describes fixed versus per-token scales and exact versus approximate GELU | Corresponding evaluation scripts, calibration settings and complete experiment logs remain TODO |
+
+ViViT/reproduction/README.md (before README cleanup, line 64): Scenic source paths in this table are relative to `workstation-followup/user/undergraduate/rjchen25/scenic-vivit/`. The draft is preserved at `workstation-followup/user/undergraduate/wfching25/HIP_Fusion/paper/concise_report_20260928/asp_reference.txt`, with a focused [Table 1 evidence excerpt](workstation-followup/evidence/table1_reference.txt). The draft retains publication placeholders, so its publication metadata requires comparison with the supplied final paper information.
+
+ViViT/reproduction/README.md (before README cleanup, line 66): The missing historical configs include `train/train_0301_5` settings, `train/train_0317_2/QAT_config_0317_2.py` and `train/train_0312_1/my_config_0312.py`. History excerpts reference `vivit_dynamic_int8_exact_gelu_20261019`, whose experiment directory was unavailable during collection. Search results are preserved in `workstation-followup/evidence/`.
+
+ViViT/reproduction/README.md (before README cleanup, line 68): The follow-up Scenic tree retains its supplied [Apache-2.0 license](workstation-followup/user/undergraduate/rjchen25/scenic-vivit/LICENSE), [SimCLR license](workstation-followup/user/undergraduate/rjchen25/scenic-vivit/simclr/LICENSE) and file-specific notices. The paper draft retains its own publication notices. Checksum coverage and documentation links passed validation. Python syntax checks passed for 55 of 56 files. The supplied `scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py` has an uncommented prose line at line 142 that raises `SyntaxError`. This issue is present in the archived source. Runtime inference and paper-result reproduction remain unverified.
+
+README technical follow-up
+- `mha_attention.h` has an inconsistent include guard and declares an older `multihead_attention` top instead of the implementation's `mha_attention` interface.
+- `ffn1.h` references undefined `MLP_DIM_package` in FFN2 helper declarations; some FFN1 helper declarations conflict with static definitions.
+- `ffn2.cpp` calls helpers before their declarations/definitions; the header only declares its top kernel.
+- `host/help_functions.h` uses unqualified `string`; standalone harnesses include it before their namespace directive.
+- Host model and batch-export paths remain environment-specific. The collected Scenic sources have an unverified runtime environment and lack the original tensor exporter, checkpoint and complete software baselines.
+- CPU quantization/accumulation details differ from FPGA implementation details. Bitwise equivalence is not established.
+- Static CU/argument/port/SLR/HBM and local-include checks do not prove compilation, C-sim, co-sim, hardware operation, accuracy or routed frequency.
+
+For header issue locations, see [MIGRATION.md](MIGRATION.md) for specific locations. HLS/OpenCL system headers are external prerequisites, not repository-local include targets.
+
+

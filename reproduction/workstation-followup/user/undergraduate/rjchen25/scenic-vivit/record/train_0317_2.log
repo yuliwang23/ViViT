@@ -1,0 +1,1183 @@
+2026-03-22 23:46:24.741963: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1774194384.759002 1511708 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1774194384.764708 1511708 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1774194384.778641 1511708 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1774194384.778678 1511708 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1774194384.778685 1511708 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1774194384.778688 1511708 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1774194388.811142 1511708 gpu_device.cc:2430] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+INFO:2026-03-22 23:46:28,850:jax._src.xla_bridge:834: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+I0322 23:46:28.850736 125919848728384 xla_bridge.py:834] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+I0322 23:46:29.037342 125919848728384 app.py:94] JAX host: 0 / 1
+I0322 23:46:29.037482 125919848728384 app.py:95] JAX devices: [CudaDevice(id=0)]
+I0322 23:46:29.037794 125919848728384 local.py:45] Setting task status: host_id: 0, host_count: 1
+I0322 23:46:29.037948 125919848728384 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2.
+I0322 23:46:29.239062 125919848728384 app.py:106] RNG: [0 0]
+I0322 23:46:29.560877 125919848728384 main.py:49] CHECKPOINT PATH: None
+I0322 23:46:29.561505 125919848728384 train_utils.py:385] device_count: 1
+I0322 23:46:29.561884 125919848728384 train_utils.py:386] num_hosts : 1
+I0322 23:46:29.561987 125919848728384 train_utils.py:387] host_id : 0
+/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+I0322 23:46:32.183896 125919848728384 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+I0322 23:46:32.184142 125919848728384 train_utils.py:409] local_batch_size : 2
+I0322 23:46:32.184458 125919848728384 train_utils.py:410] device_batch_size : 2
+I0322 23:46:32.184958 125919848728384 video_tfrecord_dataset.py:430] Loading split train
+I0322 23:46:32.185547 125919848728384 video_ops.py:585] Adding color_augment
+I0322 23:46:32.185607 125919848728384 video_tfrecord_dataset.py:327] Preprocessing graph: [FunctionDescription(fn_name='image_resize_smallest', fn=<function add_image.<locals>.<lambda> at 0x727e30707c40>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_jitter_scale', fn=functools.partial(<function scale_jitter_augm at 0x727e88746ac0>, min_scale_factor=0.9, max_scale_factor=1.33, prob=1.0), feature_name='image', stateful=False), FunctionDescription(fn_name='image_random_crop', fn=<function add_image.<locals>.<lambda> at 0x727e30707ce0>, feature_name='image', stateful=True), FunctionDescription(fn_name='image_random_flip', fn=<function add_image.<locals>.<lambda> at 0x727e30707d80>, feature_name='image', stateful=True), FunctionDescription(fn_name='image_normalize', fn=<function add_image.<locals>.<lambda> at 0x727e30707e20>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_subtract_given_mean', fn=<function add_image.<locals>.<lambda> at 0x727e30707ec0>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_divide_by_given_std', fn=<function add_image.<locals>.<lambda> at 0x727e30707f60>, feature_name='image', stateful=False), FunctionDescription(fn_name='label_one_hot', fn=<function add_label.<locals>.<lambda> at 0x727e3071c040>, feature_name='label', stateful=False), FunctionDescription(fn_name='fn_0', fn=functools.partial(<function color_default_augm at 0x727e88746b60>, zero_centering_image=True, prob_color_augment=0.8, prob_color_drop=0.1), feature_name='image', stateful=False)]
+I0322 23:46:32.185806 125919848728384 video_tfrecord_dataset.py:329] Postprocessing graph: []
+WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+Instructions for updating:
+back_prop=False is deprecated. Consider using tf.stop_gradient instead.
+Instead of:
+results = tf.map_fn(fn, elems, back_prop=False)
+Use:
+results = tf.nest.map_structure(tf.stop_gradient, tf.map_fn(fn, elems))
+W0322 23:46:32.687733 125919848728384 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+Instructions for updating:
+back_prop=False is deprecated. Consider using tf.stop_gradient instead.
+Instead of:
+results = tf.map_fn(fn, elems, back_prop=False)
+Use:
+results = tf.nest.map_structure(tf.stop_gradient, tf.map_fn(fn, elems))
+WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+Instructions for updating:
+Use fn_output_signature instead
+W0322 23:46:32.687902 125919848728384 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+Instructions for updating:
+Use fn_output_signature instead
+I0322 23:46:33.692408 125919848728384 video_dataset.py:487] Dataset created successfully
+I0322 23:46:33.798511 125919848728384 video_tfrecord_dataset.py:430] Loading split validation
+I0322 23:46:33.798947 125919848728384 video_tfrecord_dataset.py:327] Preprocessing graph: [FunctionDescription(fn_name='image_resize_smallest', fn=<function add_image.<locals>.<lambda> at 0x727e3079e200>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_central_crop', fn=<function add_image.<locals>.<lambda> at 0x727e3079cc20>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_normalize', fn=<function add_image.<locals>.<lambda> at 0x727e3079e8e0>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_subtract_given_mean', fn=<function add_image.<locals>.<lambda> at 0x727e3079dc60>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_divide_by_given_std', fn=<function add_image.<locals>.<lambda> at 0x727e3079ec00>, feature_name='image', stateful=False), FunctionDescription(fn_name='label_one_hot', fn=<function add_label.<locals>.<lambda> at 0x727e3079d440>, feature_name='label', stateful=False)]
+I0322 23:46:33.799052 125919848728384 video_tfrecord_dataset.py:329] Postprocessing graph: []
+I0322 23:46:34.013958 125919848728384 video_dataset.py:487] Dataset created successfully
+I0322 23:46:34.128313 125919848728384 video_tfrecord_dataset.py:430] Loading split test
+I0322 23:46:34.128660 125919848728384 video_tfrecord_dataset.py:327] Preprocessing graph: [FunctionDescription(fn_name='image_resize_smallest', fn=<function add_image.<locals>.<lambda> at 0x727e3079f1a0>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_central_crop', fn=<function add_image.<locals>.<lambda> at 0x727e3079c9a0>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_normalize', fn=<function add_image.<locals>.<lambda> at 0x727e307dcc20>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_subtract_given_mean', fn=<function add_image.<locals>.<lambda> at 0x727e307df560>, feature_name='image', stateful=False), FunctionDescription(fn_name='image_divide_by_given_std', fn=<function add_image.<locals>.<lambda> at 0x727e307dc900>, feature_name='image', stateful=False), FunctionDescription(fn_name='label_one_hot', fn=<function add_label.<locals>.<lambda> at 0x727e307dfba0>, feature_name='label', stateful=False)]
+I0322 23:46:34.128748 125919848728384 video_tfrecord_dataset.py:329] Postprocessing graph: []
+I0322 23:46:34.298581 125919848728384 video_dataset.py:487] Dataset created successfully
+I0322 23:46:34.411805 125919848728384 video_tfrecord_dataset.py:499] Dataset metadata:
+{'num_classes': 400, 'input_shape': (-1, 32, 224, 224, 3), 'num_train_examples': 30779, 'num_eval_examples': 11137, 'num_test_examples': 11137, 'input_dtype': <class 'jax.numpy.float32'>, 'target_is_onehot': True}
+I0322 23:46:34.483719 125919848728384 model.py:129] Using central frame initializer for input embedding
+I0322 23:46:35.665711 125919848728384 qconfig.py:204] [QWIX] module='embedding' op=conv_general_dilated0 rule=None
+I0322 23:46:37.670711 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:38.788895 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:38.832614 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:38.939159 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:40.511100 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:42.223026 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:43.841709 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:45.338618 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:46.103906 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:46.133800 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:46.182260 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:46.218612 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:46.298176 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:46.523364 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:46.649845 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:46.696475 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:47.126508 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:47.153300 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:47.178259 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:47.216223 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:47.293111 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:47.543598 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:47.670763 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:47.718327 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:48.158573 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:48.185864 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:48.213726 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:48.250388 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:48.316274 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:48.567397 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:48.701076 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:48.754862 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:49.174900 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:49.197623 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:49.225322 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:49.247939 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:49.354735 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:49.606039 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:49.722908 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:49.763404 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:50.230613 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:50.254587 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:50.275394 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:50.301500 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:50.358643 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:50.586390 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:50.708533 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:50.741372 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:51.084259 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:51.114321 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:51.134757 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:51.163596 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:51.224823 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:51.503258 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:51.611320 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:51.648781 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:52.117783 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:52.148176 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:52.168765 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:52.194043 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:52.261883 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:52.478230 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:52.590395 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:52.642144 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:53.092526 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:53.119465 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:53.156878 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:53.191657 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:53.262503 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:53.472193 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:53.590733 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:53.633356 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:54.084342 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:54.106572 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:54.155030 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:54.187709 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:54.243200 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:54.485802 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:54.616626 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:54.673930 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:55.138331 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:55.157830 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:55.206311 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:55.242236 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:55.335791 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:55.592924 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:55.719933 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:55.762844 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:56.234347 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:56.255778 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:56.307264 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:56.335266 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:46:56.403738 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:46:56.628811 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:46:56.752483 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:46:56.812428 125919848728384 qconfig.py:204] [QWIX] module='SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:46:58.585235 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:46:59.555976 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:46:59.565873 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:46:59.659812 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:00.816672 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:01.976171 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:03.513005 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:04.957755 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:05.610713 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:05.623040 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:05.634866 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:05.639295 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:05.647337 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:05.656282 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:05.669661 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:05.687250 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:05.710279 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:05.722934 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:05.737051 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:05.743948 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:05.751372 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:05.760163 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:05.775918 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:05.795076 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:05.835572 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:05.847011 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:05.859560 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:05.865697 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:05.876117 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:05.888759 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:05.902176 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:05.929043 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:05.951770 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:05.964754 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:05.975733 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:05.981118 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:05.986869 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:05.994330 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.010139 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.022747 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.049977 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.060875 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.070447 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.076438 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.084386 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.092315 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.108726 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.124373 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.153108 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.163767 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.174542 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.182237 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.190696 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.204616 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.220358 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.235742 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.256421 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.264442 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.270697 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.274449 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.279689 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.285411 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.295864 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.306885 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.330041 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.336716 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.342485 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.345631 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.349529 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.355081 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.363843 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.380872 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.400722 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.408331 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.415546 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.423146 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.432044 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.441432 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.457832 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.471018 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.501698 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.510109 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.518364 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.522064 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.526940 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.533063 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.542728 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.562312 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.586106 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query' op=dot_general0 rule=0
+I0322 23:47:06.597924 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key' op=dot_general0 rule=0
+I0322 23:47:06.606664 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value' op=dot_general0 rule=0
+I0322 23:47:06.612296 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0' op=einsum0 rule=0
+I0322 23:47:06.618302 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0' op=einsum1 rule=0
+I0322 23:47:06.625904 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out' op=dot_general0 rule=0
+I0322 23:47:06.635896 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_0' op=dot_general0 rule=0
+I0322 23:47:06.654318 125919848728384 qconfig.py:204] [QWIX] module='TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_1' op=dot_general0 rule=0
+I0322 23:47:06.828389 125919848728384 qconfig.py:204] [QWIX] module='output_projection' op=dot_general0 rule=None
+I0322 23:47:07.166703 125919848728384 parameter_overview.py:353] 
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+| Name                                                                            | Shape               | Dtype   | Size      | Mean      | Std      |
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+| SpatialTransformer/encoder_norm/bias                                            | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoder_norm/scale                                           | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 5.11e-09  | 9.94e-07 |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 1.68e-05  | 0.0228   |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -3.97e-09 | 9.65e-07 |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 3.39e-05  | 0.0228   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 6.29e-06  | 0.0361   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 1.06e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 9.22e-06  | 0.0361   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -6.79e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_1/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 8.09e-09  | 1.04e-06 |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -2.05e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 4.92e-08  | 9.92e-07 |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -6.98e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 6.65e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -3.4e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -1.44e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -2.6e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_10/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -3.6e-09  | 1.01e-06 |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.89e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 4.27e-08  | 9.79e-07 |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -9.68e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -7.44e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -3.04e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -0.000153 | 0.0361   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.75e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_11/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -4.3e-09  | 9.99e-07 |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -3.39e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -1.76e-08 | 9.77e-07 |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -2e-05    | 0.0228   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -4.87e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 2.55e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.34e-05 | 0.036    |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -8.44e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_2/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 9.31e-09  | 9.77e-07 |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -1.57e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 5.11e-08  | 1.05e-06 |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -1.89e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -9.86e-06 | 0.0361   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+I0322 23:47:07.166849 125919848728384 parameter_overview.py:353] 
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 7.95e-06  | 0.0361   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -6.19e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 8.98e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_3/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 1.49e-08  | 9.83e-07 |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 1.68e-05  | 0.0228   |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -3.19e-08 | 9.82e-07 |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 3.83e-05  | 0.0228   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -6.54e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 5.3e-05   | 0.0361   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 3.37e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -2.74e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_4/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 2.72e-09  | 9.94e-07 |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -4.66e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -4.31e-08 | 1.02e-06 |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 3.94e-06  | 0.0228   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 7.59e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 5.15e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -7.76e-06 | 0.0361   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -8.33e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_5/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -1.66e-09 | 9.99e-07 |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 2.32e-06  | 0.0228   |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -2.27e-08 | 1.03e-06 |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -1.21e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -2.27e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 6.61e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -4.79e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -7.56e-06 | 0.0361   |
+| SpatialTransformer/encoderblock_6/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 5.87e-09  | 9.95e-07 |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -2e-05    | 0.0228   |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 5.48e-08  | 9.62e-07 |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -2.64e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 1.66e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -4.25e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -3.61e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 7.15e-06  | 0.0361   |
+| SpatialTransformer/encoderblock_7/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -2.01e-08 | 1e-06    |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -1.17e-05 | 0.0228   |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 3.52e-08  | 9.83e-07 |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 2e-06     | 0.0228   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -2.19e-05 | 0.0361   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+I0322 23:47:07.166898 125919848728384 parameter_overview.py:353] 
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 3.75e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 5.58e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 8.36e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_8/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -7.64e-09 | 1e-06    |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -1.44e-06 | 0.0228   |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -3.24e-08 | 1.05e-06 |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 7.36e-07  | 0.0228   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 8.42e-07  | 0.0361   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -5.4e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 4.57e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 5.33e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_9/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | 6.2e-09   | 9.93e-07 |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 4.57e-07  | 0.0228   |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -4.46e-08 | 9.4e-07  |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 5.33e-06  | 0.0228   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -5.2e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -9.77e-07 | 0.0361   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 1.21e-05  | 0.0361   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -5.2e-05  | 0.0361   |
+| SpatialTransformer/posembed_input/pos_embedding                                 | (1, 197, 768)       | float32 | 151,296   | -1.01e-05 | 0.02     |
+| TemporalTransformer/encoder_norm/bias                                           | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoder_norm/scale                                          | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -2.01e-08 | 1.01e-06 |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 6.13e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -8.17e-10 | 9.67e-07 |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 1.7e-05   | 0.0228   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -5e-05    | 0.036    |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -0.000102 | 0.0361   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 4.59e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.64e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_1/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -1.53e-08 | 9.92e-07 |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 1.75e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -3.09e-08 | 9.66e-07 |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.91e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -1.36e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -6.46e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 9.35e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.76e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_10/LayerNorm_0/bias                            | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/LayerNorm_0/scale                           | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/LayerNorm_1/bias                            | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/LayerNorm_1/scale                           | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_0/bias                     | (3072,)             | float32 | 3,072     | 1.14e-09  | 9.86e-07 |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_0/kernel                   | (768, 3072)         | float32 | 2,359,296 | 1.65e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_1/bias                     | (768,)              | float32 | 768       | -7.96e-08 | 1.04e-06 |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_1/kernel                   | (3072, 768)         | float32 | 2,359,296 | -2.97e-06 | 0.0228   |
+I0322 23:47:07.166934 125919848728384 parameter_overview.py:353] 
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/kernel   | (768, 12, 64)       | float32 | 589,824   | -4.16e-05 | 0.036    |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/bias     | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/kernel   | (12, 64, 768)       | float32 | 589,824   | 1.45e-06  | 0.0361   |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/bias   | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/kernel | (768, 12, 64)       | float32 | 589,824   | -2.5e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/bias   | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/kernel | (768, 12, 64)       | float32 | 589,824   | -4.01e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_11/LayerNorm_0/bias                            | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/LayerNorm_0/scale                           | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/LayerNorm_1/bias                            | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/LayerNorm_1/scale                           | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_0/bias                     | (3072,)             | float32 | 3,072     | -1.45e-08 | 1.01e-06 |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_0/kernel                   | (768, 3072)         | float32 | 2,359,296 | 2.53e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_1/bias                     | (768,)              | float32 | 768       | 1.29e-08  | 9.87e-07 |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_1/kernel                   | (3072, 768)         | float32 | 2,359,296 | 8.12e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/bias     | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/kernel   | (768, 12, 64)       | float32 | 589,824   | -1.67e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/bias     | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/kernel   | (12, 64, 768)       | float32 | 589,824   | -4.46e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/bias   | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/kernel | (768, 12, 64)       | float32 | 589,824   | -1.82e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/bias   | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/kernel | (768, 12, 64)       | float32 | 589,824   | 3.1e-05   | 0.0361   |
+| TemporalTransformer/encoderblock_2/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | 7.57e-09  | 1.01e-06 |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -4.56e-06 | 0.0228   |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 3.63e-08  | 9.93e-07 |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 5.97e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -4.89e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 5.82e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -5.5e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.29e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_3/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | 1.42e-08  | 9.97e-07 |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -6.04e-06 | 0.0228   |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -5.47e-08 | 9.74e-07 |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.53e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -9.34e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 5.19e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.24e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -2.69e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_4/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | 3.97e-08  | 1e-06    |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 2.37e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 7.69e-08  | 1.02e-06 |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 1.67e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -2.52e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -3.85e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.78e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | 1.61e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_5/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -1.44e-08 | 9.97e-07 |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 2.5e-05   | 0.0228   |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 2.3e-08   | 9.76e-07 |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.29e-05 | 0.0228   |
+I0322 23:47:07.166968 125919848728384 parameter_overview.py:353] 
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 9.67e-07  | 0.036    |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -1.26e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 4.2e-05   | 0.0361   |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.79e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_6/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -4.99e-09 | 9.85e-07 |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.28e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 5.39e-08  | 9.73e-07 |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -6.24e-06 | 0.0228   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -1.29e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -7.54e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -2.53e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | 2.34e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_7/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -1.5e-08  | 9.93e-07 |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.36e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 1.7e-08   | 1e-06    |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -2.84e-06 | 0.0228   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 2.82e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -3.91e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.49e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -2.45e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_8/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | 1.11e-08  | 1.01e-06 |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 1.62e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 4.73e-08  | 9.92e-07 |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 7.37e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -1.9e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -3.52e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 5.15e-06  | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -5.52e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_9/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -1.51e-08 | 9.91e-07 |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 8.41e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -7.79e-08 | 9.63e-07 |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 1.69e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -2.7e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 7.02e-06  | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 5.78e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 0.0       | 0.0      |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -6.42e-05 | 0.0361   |
+| TemporalTransformer/posembed_input/pos_embedding                                | (1, 17, 768)        | float32 | 13,056    | 4.67e-05  | 0.02     |
+| cls_SpatialTransformer                                                          | (1, 1, 768)         | float32 | 768       | 0.0       | 0.0      |
+| cls_TemporalTransformer                                                         | (1, 1, 768)         | float32 | 768       | 0.0       | 0.0      |
+| embedding/bias                                                                  | (768,)              | float32 | 768       | 0.0       | 0.0      |
+| embedding/kernel                                                                | (2, 16, 16, 3, 768) | float32 | 1,179,648 | -2.23e-06 | 0.00636  |
+| output_projection/bias                                                          | (400,)              | float32 | 400       | 0.0       | 0.0      |
+| output_projection/kernel                                                        | (768, 400)          | float32 | 307,200   | 0.0       | 0.0      |
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+I0322 23:47:07.166999 125919848728384 parameter_overview.py:353] 
+Total: 171,765,904 -- 687,063,616 bytes
+I0322 23:47:07.167552 125919848728384 debug_utils.py:86] Total params: 171765904
+I0322 23:47:07.220616 125919848728384 model.py:129] Using central frame initializer for input embedding
+I0322 23:47:10.112903 125919848728384 debug_utils.py:143] GFLOPs 286.615 for input spec: [((-1, 32, 224, 224, 3), <class 'jax.numpy.float32'>)]
+I0322 23:47:10.119603 125919848728384 ricky_trainer.py:274] type of params: <class 'flax.core.frozen_dict.FrozenDict'>
+I0322 23:47:10.120183 125919848728384 optimizers.py:234] Optimizer config after backwards compatibility operations:
+optimizer: adamw
+weight_decay: 0.0005
+
+I0322 23:47:10.120854 125919848728384 ricky_trainer.py:286] <optax.transforms._accumulation.MultiSteps object at 0x727e303bf830>
+I0322 23:47:10.781270 125919848728384 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2 with prefix checkpoint_
+I0322 23:47:10.781393 125919848728384 ricky_trainer.py:313] restored model from pretrain checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001.
+I0322 23:47:10.781527 125919848728384 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001
+I0322 23:47:52.570100 125919848728384 parameter_overview.py:353] 
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+| Name                                                                            | Shape               | Dtype   | Size      | Mean      | Std      |
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+| SpatialTransformer/encoder_norm/bias                                            | (768,)              | float32 | 768       | -0.0177   | 0.0323   |
+| SpatialTransformer/encoder_norm/scale                                           | (768,)              | float32 | 768       | 0.211     | 0.0251   |
+| SpatialTransformer/encoderblock_0/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.013     | 0.0315   |
+| SpatialTransformer/encoderblock_0/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.121     | 0.0401   |
+| SpatialTransformer/encoderblock_0/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.0201    | 0.0794   |
+| SpatialTransformer/encoderblock_0/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.226     | 0.128    |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0726   | 0.0512   |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -0.00445  | 0.0767   |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 0.00067   | 0.0493   |
+| SpatialTransformer/encoderblock_0/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 1.38e-06  | 0.0504   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.0018   | 0.0764   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 0.000121  | 0.128    |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.00275  | 0.0696   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -9.91e-06 | 0.0513   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | -0.00331  | 0.242    |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -6.85e-05 | 0.128    |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | -0.000905 | 0.0166   |
+| SpatialTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | -0.000132 | 0.0495   |
+| SpatialTransformer/encoderblock_1/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00441   | 0.0355   |
+| SpatialTransformer/encoderblock_1/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.163     | 0.0619   |
+| SpatialTransformer/encoderblock_1/LayerNorm_1/bias                              | (768,)              | float32 | 768       | 0.00773   | 0.0719   |
+| SpatialTransformer/encoderblock_1/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.245     | 0.06     |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0692   | 0.0363   |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | -0.00155  | 0.0772   |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -4.2e-05  | 0.0339   |
+| SpatialTransformer/encoderblock_1/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 2.27e-05  | 0.0555   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.000355  | 0.0686   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 3.8e-05   | 0.1      |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 5.28e-05  | 0.0439   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -1.11e-05 | 0.0552   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | -0.00664  | 0.259    |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -1.99e-05 | 0.102    |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.00159   | 0.0169   |
+| SpatialTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 6.13e-05  | 0.055    |
+| SpatialTransformer/encoderblock_10/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0169    | 0.0626   |
+| SpatialTransformer/encoderblock_10/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.527     | 0.0471   |
+| SpatialTransformer/encoderblock_10/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -0.0115   | 0.303    |
+| SpatialTransformer/encoderblock_10/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.82      | 0.154    |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.0626   | 0.0494   |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 0.000799  | 0.0952   |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 0.0017    | 0.167    |
+| SpatialTransformer/encoderblock_10/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -0.000335 | 0.133    |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 1.12e-05  | 0.059    |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 4.66e-05  | 0.0778   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -0.00254  | 0.122    |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 1.1e-06   | 0.0847   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -0.00119  | 0.104    |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.64e-05 | 0.0781   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -0.00141  | 0.0329   |
+| SpatialTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -0.000133 | 0.0851   |
+| SpatialTransformer/encoderblock_11/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 0.0125    | 0.132    |
+| SpatialTransformer/encoderblock_11/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.692     | 0.0604   |
+| SpatialTransformer/encoderblock_11/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -0.0589   | 0.189    |
+| SpatialTransformer/encoderblock_11/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.11      | 0.0932   |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.0878   | 0.0472   |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 0.00404   | 0.0885   |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 0.00118   | 0.357    |
+| SpatialTransformer/encoderblock_11/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -0.000232 | 0.121    |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 0.000401  | 0.0633   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 8.6e-05   | 0.0632   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -0.0051   | 0.113    |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 1.64e-05  | 0.116    |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 0.0028    | 0.0981   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 7.84e-06  | 0.0633   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 6.37e-05  | 0.0589   |
+| SpatialTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.92e-05 | 0.115    |
+| SpatialTransformer/encoderblock_2/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00255   | 0.0327   |
+| SpatialTransformer/encoderblock_2/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.218     | 0.0589   |
+| SpatialTransformer/encoderblock_2/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00354  | 0.0727   |
+| SpatialTransformer/encoderblock_2/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.267     | 0.0473   |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0644   | 0.0328   |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.00119   | 0.0774   |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.000597 | 0.0361   |
+| SpatialTransformer/encoderblock_2/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -1.24e-05 | 0.0554   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.00231   | 0.0752   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 3.62e-05  | 0.0888   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.00055   | 0.0338   |
+I0322 23:47:52.570257 125919848728384 parameter_overview.py:353] 
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -9.99e-06 | 0.0642   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.00299   | 0.194    |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 4.42e-06  | 0.0898   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | -0.00107  | 0.0189   |
+| SpatialTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 2.5e-07   | 0.0644   |
+| SpatialTransformer/encoderblock_3/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00114   | 0.0316   |
+| SpatialTransformer/encoderblock_3/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.247     | 0.0532   |
+| SpatialTransformer/encoderblock_3/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00254  | 0.0744   |
+| SpatialTransformer/encoderblock_3/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.308     | 0.0443   |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0658   | 0.0341   |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.00075   | 0.0779   |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.000286 | 0.0395   |
+| SpatialTransformer/encoderblock_3/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -1.16e-05 | 0.0597   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.000289 | 0.069    |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 2.47e-05  | 0.0826   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | 0.000305  | 0.0266   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 1.24e-05  | 0.0684   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.00125   | 0.173    |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -3.22e-05 | 0.0829   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.0013    | 0.0298   |
+| SpatialTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 1e-05     | 0.07     |
+| SpatialTransformer/encoderblock_4/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00149   | 0.0312   |
+| SpatialTransformer/encoderblock_4/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.266     | 0.0533   |
+| SpatialTransformer/encoderblock_4/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00047  | 0.0759   |
+| SpatialTransformer/encoderblock_4/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.329     | 0.0358   |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0668   | 0.0328   |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.00021   | 0.078    |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.000423 | 0.0469   |
+| SpatialTransformer/encoderblock_4/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -6.89e-06 | 0.066    |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.00284   | 0.0662   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -4.91e-05 | 0.0825   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.000377 | 0.0284   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -5.91e-06 | 0.0702   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | -8e-05    | 0.169    |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -2.22e-05 | 0.0828   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 6.32e-05  | 0.0321   |
+| SpatialTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 6.81e-06  | 0.0716   |
+| SpatialTransformer/encoderblock_5/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00306   | 0.0318   |
+| SpatialTransformer/encoderblock_5/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.289     | 0.0457   |
+| SpatialTransformer/encoderblock_5/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00331  | 0.0769   |
+| SpatialTransformer/encoderblock_5/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.364     | 0.0364   |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0663   | 0.0279   |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.000669  | 0.0788   |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.000117 | 0.0514   |
+| SpatialTransformer/encoderblock_5/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 2.33e-06  | 0.0729   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.00121  | 0.067    |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -4.79e-05 | 0.0828   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.00102  | 0.0373   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | -4.74e-06 | 0.0711   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.00163   | 0.166    |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 1.19e-05  | 0.0826   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.00117   | 0.0371   |
+| SpatialTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 8.82e-06  | 0.072    |
+| SpatialTransformer/encoderblock_6/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00245   | 0.0382   |
+| SpatialTransformer/encoderblock_6/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.307     | 0.0418   |
+| SpatialTransformer/encoderblock_6/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00155  | 0.077    |
+| SpatialTransformer/encoderblock_6/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.401     | 0.037    |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0656   | 0.0301   |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.000181  | 0.0794   |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | 1.15e-05  | 0.0565   |
+| SpatialTransformer/encoderblock_6/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -1.03e-05 | 0.0787   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.00217  | 0.0655   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 3.59e-05  | 0.0819   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.000833 | 0.0359   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 7.21e-06  | 0.0725   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | -0.00587  | 0.161    |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -2.4e-05  | 0.0814   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.000449  | 0.0384   |
+| SpatialTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 3.11e-05  | 0.0732   |
+| SpatialTransformer/encoderblock_7/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00383   | 0.0445   |
+| SpatialTransformer/encoderblock_7/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.347     | 0.0397   |
+| SpatialTransformer/encoderblock_7/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00119  | 0.0839   |
+| SpatialTransformer/encoderblock_7/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.459     | 0.0448   |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0649   | 0.0257   |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.000187  | 0.0787   |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.000231 | 0.0647   |
+| SpatialTransformer/encoderblock_7/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 1.43e-05  | 0.0849   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | 0.00184   | 0.0609   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 7.92e-05  | 0.08     |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.000674 | 0.0495   |
+I0322 23:47:52.570324 125919848728384 parameter_overview.py:353] 
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 2.58e-05  | 0.0751   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.0024    | 0.14     |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | -2.1e-05  | 0.0796   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.00117   | 0.0378   |
+| SpatialTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 3.48e-05  | 0.0761   |
+| SpatialTransformer/encoderblock_8/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.00457   | 0.0508   |
+| SpatialTransformer/encoderblock_8/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.386     | 0.0399   |
+| SpatialTransformer/encoderblock_8/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.000871 | 0.0954   |
+| SpatialTransformer/encoderblock_8/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 0.586     | 0.0587   |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0614   | 0.0258   |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.000135  | 0.0798   |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.00117  | 0.099    |
+| SpatialTransformer/encoderblock_8/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | 4.88e-05  | 0.0929   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.000972 | 0.0647   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | -0.000172 | 0.0805   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.00101  | 0.0814   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 1.32e-05  | 0.0764   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.00446   | 0.129    |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 8.9e-05   | 0.0803   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 7.44e-05  | 0.0357   |
+| SpatialTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 3.27e-05  | 0.077    |
+| SpatialTransformer/encoderblock_9/LayerNorm_0/bias                              | (768,)              | float32 | 768       | 0.0093    | 0.0505   |
+| SpatialTransformer/encoderblock_9/LayerNorm_0/scale                             | (768,)              | float32 | 768       | 0.439     | 0.0415   |
+| SpatialTransformer/encoderblock_9/LayerNorm_1/bias                              | (768,)              | float32 | 768       | -0.00303  | 0.159    |
+| SpatialTransformer/encoderblock_9/LayerNorm_1/scale                             | (768,)              | float32 | 768       | 1.02      | 0.0985   |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_0/bias                       | (3072,)             | float32 | 3,072     | -0.0599   | 0.0287   |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_0/kernel                     | (768, 3072)         | float32 | 2,359,296 | 0.000428  | 0.0845   |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_1/bias                       | (768,)              | float32 | 768       | -0.00268  | 0.101    |
+| SpatialTransformer/encoderblock_9/MlpBlock_0/Dense_1/kernel                     | (3072, 768)         | float32 | 2,359,296 | -0.000149 | 0.104    |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/bias       | (12, 64)            | float32 | 768       | -0.000469 | 0.0582   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/kernel     | (768, 12, 64)       | float32 | 589,824   | 3.27e-05  | 0.0791   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/bias       | (768,)              | float32 | 768       | -0.0021   | 0.118    |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/kernel     | (12, 64, 768)       | float32 | 589,824   | 1.43e-06  | 0.0794   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/bias     | (12, 64)            | float32 | 768       | 0.00386   | 0.133    |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/kernel   | (768, 12, 64)       | float32 | 589,824   | 6.67e-05  | 0.0789   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/bias     | (12, 64)            | float32 | 768       | 0.000634  | 0.0269   |
+| SpatialTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/kernel   | (768, 12, 64)       | float32 | 589,824   | 0.00013   | 0.0801   |
+| SpatialTransformer/posembed_input/pos_embedding                                 | (1, 197, 768)       | float32 | 151,296   | 0.000544  | 0.143    |
+| TemporalTransformer/encoder_norm/bias                                           | (768,)              | float32 | 768       | -1.46e-06 | 0.00789  |
+| TemporalTransformer/encoder_norm/scale                                          | (768,)              | float32 | 768       | 1.14      | 0.0222   |
+| TemporalTransformer/encoderblock_0/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 4.51e-05  | 0.00443  |
+| TemporalTransformer/encoderblock_0/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.995     | 0.00382  |
+| TemporalTransformer/encoderblock_0/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 7.99e-06  | 0.00273  |
+| TemporalTransformer/encoderblock_0/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.01      | 0.00344  |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.0024   | 0.00111  |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.23e-06 | 0.0231   |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -1.26e-06 | 0.0016   |
+| TemporalTransformer/encoderblock_0/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 1.78e-05  | 0.023    |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -5.84e-07 | 3.77e-05 |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -2.4e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 2.05e-06  | 0.00256  |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 2.06e-05  | 0.0362   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -0.000112 | 0.00469  |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.9e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 2.32e-05  | 0.00282  |
+| TemporalTransformer/encoderblock_0/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -0.000108 | 0.0363   |
+| TemporalTransformer/encoderblock_1/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 1.48e-05  | 0.00175  |
+| TemporalTransformer/encoderblock_1/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.996     | 0.00252  |
+| TemporalTransformer/encoderblock_1/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -5.43e-05 | 0.00125  |
+| TemporalTransformer/encoderblock_1/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.01      | 0.00219  |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000871 | 0.00063  |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 2.68e-05  | 0.0229   |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 2.09e-06  | 0.000911 |
+| TemporalTransformer/encoderblock_1/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.2e-05  | 0.0229   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -8.72e-07 | 1.19e-05 |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 3.81e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 8.59e-07  | 0.00119  |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -4.44e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 1.19e-05  | 0.000325 |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.56e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -7.62e-06 | 0.00129  |
+| TemporalTransformer/encoderblock_1/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.21e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_10/LayerNorm_0/bias                            | (768,)              | float32 | 768       | 1.37e-07  | 0.000737 |
+| TemporalTransformer/encoderblock_10/LayerNorm_0/scale                           | (768,)              | float32 | 768       | 1.0       | 0.000604 |
+| TemporalTransformer/encoderblock_10/LayerNorm_1/bias                            | (768,)              | float32 | 768       | 1.93e-05  | 0.000431 |
+| TemporalTransformer/encoderblock_10/LayerNorm_1/scale                           | (768,)              | float32 | 768       | 1.0       | 0.000604 |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_0/bias                     | (3072,)             | float32 | 3,072     | -0.000133 | 0.000345 |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_0/kernel                   | (768, 3072)         | float32 | 2,359,296 | -3.09e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_1/bias                     | (768,)              | float32 | 768       | 1.89e-07  | 0.000744 |
+| TemporalTransformer/encoderblock_10/MlpBlock_0/Dense_1/kernel                   | (3072, 768)         | float32 | 2,359,296 | -4.89e-06 | 0.0228   |
+I0322 23:47:52.570379 125919848728384 parameter_overview.py:353] 
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/bias     | (12, 64)            | float32 | 768       | -8.77e-09 | 5e-06    |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/key/kernel   | (768, 12, 64)       | float32 | 589,824   | 1.86e-06  | 0.0361   |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/bias     | (768,)              | float32 | 768       | 2.9e-06   | 0.000734 |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/out/kernel   | (12, 64, 768)       | float32 | 589,824   | 4.87e-06  | 0.0361   |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/bias   | (12, 64)            | float32 | 768       | -5.57e-06 | 0.000247 |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/query/kernel | (768, 12, 64)       | float32 | 589,824   | 5.21e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/bias   | (12, 64)            | float32 | 768       | 3.74e-05  | 0.000727 |
+| TemporalTransformer/encoderblock_10/MultiHeadDotProductAttention_0/value/kernel | (768, 12, 64)       | float32 | 589,824   | -8.56e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_11/LayerNorm_0/bias                            | (768,)              | float32 | 768       | -5.65e-05 | 0.000771 |
+| TemporalTransformer/encoderblock_11/LayerNorm_0/scale                           | (768,)              | float32 | 768       | 1.0       | 0.000574 |
+| TemporalTransformer/encoderblock_11/LayerNorm_1/bias                            | (768,)              | float32 | 768       | -2.32e-05 | 0.000455 |
+| TemporalTransformer/encoderblock_11/LayerNorm_1/scale                           | (768,)              | float32 | 768       | 1.0       | 0.00058  |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_0/bias                     | (3072,)             | float32 | 3,072     | -0.000139 | 0.000354 |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_0/kernel                   | (768, 3072)         | float32 | 2,359,296 | 8.92e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_1/bias                     | (768,)              | float32 | 768       | -9.69e-07 | 0.000771 |
+| TemporalTransformer/encoderblock_11/MlpBlock_0/Dense_1/kernel                   | (3072, 768)         | float32 | 2,359,296 | -1.26e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/bias     | (12, 64)            | float32 | 768       | 3e-07     | 4.87e-06 |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/key/kernel   | (768, 12, 64)       | float32 | 589,824   | -5.02e-05 | 0.036    |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/bias     | (768,)              | float32 | 768       | 3.99e-07  | 0.000754 |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/out/kernel   | (12, 64, 768)       | float32 | 589,824   | 4.17e-05  | 0.036    |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/bias   | (12, 64)            | float32 | 768       | 3.58e-06  | 0.000248 |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/query/kernel | (768, 12, 64)       | float32 | 589,824   | 3.98e-05  | 0.036    |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/bias   | (12, 64)            | float32 | 768       | -4.26e-05 | 0.000763 |
+| TemporalTransformer/encoderblock_11/MultiHeadDotProductAttention_0/value/kernel | (768, 12, 64)       | float32 | 589,824   | 3.89e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_2/LayerNorm_0/bias                             | (768,)              | float32 | 768       | -1.66e-05 | 0.000981 |
+| TemporalTransformer/encoderblock_2/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.998     | 0.00159  |
+| TemporalTransformer/encoderblock_2/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -6.45e-06 | 0.000854 |
+| TemporalTransformer/encoderblock_2/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.00158  |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.00051  | 0.000487 |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.97e-05 | 0.0229   |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 2.55e-06  | 0.000738 |
+| TemporalTransformer/encoderblock_2/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.39e-05 | 0.0229   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -2.6e-07  | 9.45e-06 |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -2.33e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 1.31e-06  | 0.000825 |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -6.48e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 1.63e-05  | 0.000275 |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -1.96e-05 | 0.036    |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 2.61e-05  | 0.000839 |
+| TemporalTransformer/encoderblock_2/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -0.000134 | 0.0361   |
+| TemporalTransformer/encoderblock_3/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 6.27e-05  | 0.000723 |
+| TemporalTransformer/encoderblock_3/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.998     | 0.00125  |
+| TemporalTransformer/encoderblock_3/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -1.93e-05 | 0.000698 |
+| TemporalTransformer/encoderblock_3/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.00128  |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000354 | 0.000417 |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 5.55e-06  | 0.0229   |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -3.76e-07 | 0.000709 |
+| TemporalTransformer/encoderblock_3/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -3.59e-06 | 0.0228   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -9.61e-08 | 7.3e-06  |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -8.61e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -1.89e-06 | 0.000708 |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -2.25e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -5.6e-06  | 0.000251 |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -2.05e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -1.17e-05 | 0.000683 |
+| TemporalTransformer/encoderblock_3/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.28e-05 | 0.036    |
+| TemporalTransformer/encoderblock_4/LayerNorm_0/bias                             | (768,)              | float32 | 768       | -3.17e-06 | 0.000657 |
+| TemporalTransformer/encoderblock_4/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.999     | 0.00105  |
+| TemporalTransformer/encoderblock_4/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -4.66e-05 | 0.000561 |
+| TemporalTransformer/encoderblock_4/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.00112  |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000261 | 0.000384 |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 1.71e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 7.18e-07  | 0.000676 |
+| TemporalTransformer/encoderblock_4/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.65e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 2.6e-07   | 6.94e-06 |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -0.000121 | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 9.22e-07  | 0.00068  |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 4.49e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -1.03e-05 | 0.00025  |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 5.45e-07  | 0.0361   |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -6.05e-06 | 0.000653 |
+| TemporalTransformer/encoderblock_4/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -4.88e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_5/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 1.39e-05  | 0.000603 |
+| TemporalTransformer/encoderblock_5/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.999     | 0.000904 |
+| TemporalTransformer/encoderblock_5/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 3.26e-05  | 0.000539 |
+| TemporalTransformer/encoderblock_5/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000991 |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000225 | 0.000354 |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.12e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -1.4e-06  | 0.000679 |
+| TemporalTransformer/encoderblock_5/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 9.2e-06   | 0.0228   |
+I0322 23:47:52.570430 125919848728384 parameter_overview.py:353] 
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -6.3e-07  | 6.52e-06 |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | 2.04e-05  | 0.036    |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -1.05e-06 | 0.000667 |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 6.27e-05  | 0.036    |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -2.97e-06 | 0.000248 |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 1.51e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -1.86e-05 | 0.000607 |
+| TemporalTransformer/encoderblock_5/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | 9.14e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_6/LayerNorm_0/bias                             | (768,)              | float32 | 768       | 1.72e-05  | 0.000602 |
+| TemporalTransformer/encoderblock_6/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.999     | 0.000814 |
+| TemporalTransformer/encoderblock_6/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 4.41e-05  | 0.000462 |
+| TemporalTransformer/encoderblock_6/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000838 |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000189 | 0.00034  |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -3.02e-06 | 0.0229   |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 1.91e-06  | 0.000683 |
+| TemporalTransformer/encoderblock_6/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 6.87e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -1.36e-07 | 6.28e-06 |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -3.04e-05 | 0.036    |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | 1.77e-06  | 0.000659 |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -2.09e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -1.09e-06 | 0.000243 |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 2.04e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | 1.18e-05  | 0.000607 |
+| TemporalTransformer/encoderblock_6/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -5.72e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_7/LayerNorm_0/bias                             | (768,)              | float32 | 768       | -1.45e-05 | 0.000626 |
+| TemporalTransformer/encoderblock_7/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 0.999     | 0.000738 |
+| TemporalTransformer/encoderblock_7/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 2.22e-05  | 0.00045  |
+| TemporalTransformer/encoderblock_7/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000815 |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000155 | 0.000343 |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 1.41e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -2.92e-06 | 0.000695 |
+| TemporalTransformer/encoderblock_7/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 1.43e-05  | 0.0228   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -1.86e-08 | 5.95e-06 |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -2.72e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -2.8e-06  | 0.000679 |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -3.32e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 6.88e-06  | 0.000256 |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 7.14e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -9.58e-06 | 0.000652 |
+| TemporalTransformer/encoderblock_7/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | -3.32e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_8/LayerNorm_0/bias                             | (768,)              | float32 | 768       | -2.58e-05 | 0.000717 |
+| TemporalTransformer/encoderblock_8/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000698 |
+| TemporalTransformer/encoderblock_8/LayerNorm_1/bias                             | (768,)              | float32 | 768       | 4.11e-08  | 0.000464 |
+| TemporalTransformer/encoderblock_8/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000699 |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000149 | 0.000339 |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | -1.14e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | -1.65e-06 | 0.000715 |
+| TemporalTransformer/encoderblock_8/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | 9.19e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | 2.41e-07  | 5.63e-06 |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -3.45e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -2.29e-06 | 0.000694 |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | 3.02e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | 1.69e-05  | 0.000261 |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | -2.05e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -4.02e-06 | 0.000694 |
+| TemporalTransformer/encoderblock_8/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | 4.63e-07  | 0.0361   |
+| TemporalTransformer/encoderblock_9/LayerNorm_0/bias                             | (768,)              | float32 | 768       | -1.93e-07 | 0.000671 |
+| TemporalTransformer/encoderblock_9/LayerNorm_0/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000639 |
+| TemporalTransformer/encoderblock_9/LayerNorm_1/bias                             | (768,)              | float32 | 768       | -1.2e-06  | 0.000415 |
+| TemporalTransformer/encoderblock_9/LayerNorm_1/scale                            | (768,)              | float32 | 768       | 1.0       | 0.000668 |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_0/bias                      | (3072,)             | float32 | 3,072     | -0.000131 | 0.000342 |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_0/kernel                    | (768, 3072)         | float32 | 2,359,296 | 7.38e-06  | 0.0228   |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_1/bias                      | (768,)              | float32 | 768       | 5.13e-08  | 0.000721 |
+| TemporalTransformer/encoderblock_9/MlpBlock_0/Dense_1/kernel                    | (3072, 768)         | float32 | 2,359,296 | -1.99e-05 | 0.0228   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/bias      | (12, 64)            | float32 | 768       | -3.54e-07 | 5.3e-06  |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/key/kernel    | (768, 12, 64)       | float32 | 589,824   | -3.36e-06 | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/bias      | (768,)              | float32 | 768       | -2.42e-06 | 0.000713 |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/out/kernel    | (12, 64, 768)       | float32 | 589,824   | -8.25e-05 | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/bias    | (12, 64)            | float32 | 768       | -8.39e-06 | 0.000251 |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/query/kernel  | (768, 12, 64)       | float32 | 589,824   | 2.68e-05  | 0.0361   |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/bias    | (12, 64)            | float32 | 768       | -4.44e-05 | 0.000696 |
+| TemporalTransformer/encoderblock_9/MultiHeadDotProductAttention_0/value/kernel  | (768, 12, 64)       | float32 | 589,824   | 4.28e-05  | 0.0361   |
+| TemporalTransformer/posembed_input/pos_embedding                                | (1, 17, 768)        | float32 | 13,056    | 0.000204  | 0.0214   |
+| cls_SpatialTransformer                                                          | (1, 1, 768)         | float32 | 768       | 3.7e-06   | 0.00795  |
+| cls_TemporalTransformer                                                         | (1, 1, 768)         | float32 | 768       | -1.82e-06 | 0.0169   |
+| embedding/bias                                                                  | (768,)              | float32 | 768       | 0.00669   | 0.18     |
+| embedding/kernel                                                                | (2, 16, 16, 3, 768) | float32 | 1,179,648 | -8.26e-06 | 0.0355   |
+| output_projection/bias                                                          | (400,)              | float32 | 400       | -4.41e-05 | 0.0152   |
+| output_projection/kernel                                                        | (768, 400)          | float32 | 307,200   | -1.15e-07 | 0.0283   |
++---------------------------------------------------------------------------------+---------------------+---------+-----------+-----------+----------+
+I0322 23:47:52.570475 125919848728384 parameter_overview.py:353] 
+Total: 171,765,904 -- 687,063,616 bytes
+I0322 23:47:52.570948 125919848728384 debug_utils.py:86] Total params: 171765904
+I0322 23:47:53.549252 125919848728384 ricky_trainer.py:437] Starting training loop at step 1.
+I0322 23:47:53.550262 125878655837760 logging_writer.py:48] [1] gflops=286.615, num_trainable_params=171765904
+I0322 23:47:53.550892 125919848728384 local.py:41] Setting work unit notes: First step compilations...
+Steps:0/1231120 [0.0%]
+I0322 23:47:55.310544 125919848728384 model.py:129] Using central frame initializer for input embedding
+/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3], float32[1,2,400].
+See an explanation at https://docs.jax.dev/en/latest/faq.html#buffer-donation.
+  warnings.warn("Some donated buffers were not usable:"
+W0322 23:48:20.304410 1511708 autotuner.cc:549] No reference output found even though buffer checking was requested while autotuning
+W0322 23:48:23.558845 1511708 autotuner.cc:549] No reference output found even though buffer checking was requested while autotuning
+W0322 23:48:23.686781 1511708 autotuner.cc:549] No reference output found even though buffer checking was requested while autotuning
+W0322 23:48:25.333974 1511708 autotuner.cc:549] No reference output found even though buffer checking was requested while autotuning
+I0322 23:50:13.918111 125919848728384 local.py:41] Setting work unit notes: Steps:0/1231120 [0.0%]
+I0322 23:50:13.948793 125878655837760 logging_writer.py:48] [1] train_accuracy=0.5, train_accuracy_top_5=1, train_loss=0.5912209749221802
+I0322 23:50:13.951626 125878655837760 logging_writer.py:48] [1] l2_grads=0.5000001192092896, l2_params=823.8106689453125, l2_updates=0.0, learning_rate=0.0
+I0322 23:50:14.449516 125919848728384 model.py:129] Using central frame initializer for input embedding
+/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3].
+See an explanation at https://docs.jax.dev/en/latest/faq.html#buffer-donation.
+  warnings.warn("Some donated buffers were not usable:"
+I0322 23:58:44.072743 125876080191040 logging_writer.py:48] [1] valid_accuracy=0.712785, valid_accuracy_top_5=0.889208, valid_loss=1.3265031576156616
+I0322 23:58:44.683020 125919848728384 model.py:129] Using central frame initializer for input embedding
+I0323 00:00:31.985023 125919848728384 local.py:41] Setting work unit notes: Steps:0/1231120 [0.0%]
+I0323 00:00:31.990206 125874256467520 logging_writer.py:48] [2] train_accuracy=1, train_accuracy_top_5=1, train_loss=0.8024019002914429
+I0323 00:00:31.991699 125874256467520 logging_writer.py:48] [2] l2_grads=0.4999999403953552, l2_params=823.8106689453125, l2_updates=0.0, learning_rate=7.804369928088306e-10
+I0323 00:00:42.990604 125919848728384 local.py:50] Created artifact [10] Profile of type ArtifactType.URL and value None.
+I0323 00:23:48.084918 125919848728384 checkpoints.py:571] Saving checkpoint at step: 5001
+I0323 00:23:53.689464 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_5001
+I0323 00:47:01.232480 125919848728384 checkpoints.py:571] Saving checkpoint at step: 10001
+I0323 00:47:06.558594 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_10001
+I0323 01:00:43.017838 125919848728384 local.py:50] Created artifact [12914] Profile of type ArtifactType.URL and value None.
+I0323 01:10:19.287574 125919848728384 checkpoints.py:571] Saving checkpoint at step: 15001
+I0323 01:10:24.592077 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_15001
+I0323 01:12:10.857838 125919848728384 local.py:41] Setting work unit notes: 3.1 steps/s, 1.2% (15389/1231120), ETA: 4d11h54m (1h24m : 0.5% checkpoint, 10.1% eval)
+I0323 01:12:10.858858 125867507279424 logging_writer.py:48] [15389] steps_per_sec=3.12953
+I0323 01:12:10.861644 125867507279424 logging_writer.py:48] [15389] uptime=5057.31
+I0323 01:12:12.752904 125919848728384 local.py:41] Setting work unit notes: Steps:15390/1231120 [1.3%]
+Walltime:1h25m (23s Not-train)
+ETA:94h23m
+Total train time:95h34m
+I0323 01:12:12.814907 125867507279424 logging_writer.py:48] [15390] core_hours=1.18816, core_hours_NVIDIA GeForce RTX 5070=1.18816, epoch=1.00006, examples_seen=30780, img/sec=7.19508, img/sec/core=7.19508, uptime=5101.97
+I0323 01:13:03.234195 125867507279424 logging_writer.py:48] [15390] train_accuracy=0.568527, train_accuracy_top_5=0.7822, train_loss=1.9283170700073242
+I0323 01:13:03.234547 125867507279424 logging_writer.py:48] [15390] l2_grads=0.5, l2_params=823.81103515625, l2_updates=0.0002824459515977651, learning_rate=6.005853265378391e-06
+I0323 01:21:20.740320 125867498886720 logging_writer.py:48] [15390] valid_accuracy=0.705064, valid_accuracy_top_5=0.882923, valid_loss=1.324869990348816
+I0323 01:42:40.380944 125919848728384 checkpoints.py:571] Saving checkpoint at step: 20001
+I0323 01:42:45.812784 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_20001
+I0323 01:42:45.813225 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_5001
+I0323 02:00:43.468346 125919848728384 local.py:50] Created artifact [23853] Profile of type ArtifactType.URL and value None.
+I0323 02:05:59.398777 125919848728384 checkpoints.py:571] Saving checkpoint at step: 25001
+I0323 02:06:04.766189 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_25001
+I0323 02:06:04.766626 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_10001
+I0323 02:29:13.364356 125919848728384 checkpoints.py:571] Saving checkpoint at step: 30001
+I0323 02:29:18.766361 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_30001
+I0323 02:29:19.207961 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_15001
+I0323 02:32:53.362521 125919848728384 local.py:41] Setting work unit notes: 3.2 steps/s, 2.5% (30778/1231120), ETA: 4d8h55m (2h44m : 0.4% checkpoint, 10.2% eval)
+I0323 02:32:53.363434 125855627966016 logging_writer.py:48] [30778] steps_per_sec=3.1779
+I0323 02:32:53.365256 125855627966016 logging_writer.py:48] [30778] uptime=9899.82
+I0323 02:32:55.250934 125919848728384 local.py:41] Setting work unit notes: Steps:30779/1231120 [2.5%]
+Walltime:2h45m (9m52s Not-train)
+ETA:99h3m
+Total train time:101h35m
+I0323 02:32:55.303864 125855627966016 logging_writer.py:48] [30779] core_hours=2.37523, core_hours_NVIDIA GeForce RTX 5070=2.37523, epoch=2.00006, examples_seen=61558, img/sec=7.20213, img/sec/core=7.20213, uptime=9944.47
+I0323 02:33:32.149131 125855627966016 logging_writer.py:48] [30779] train_accuracy=0.577166, train_accuracy_top_5=0.782474, train_loss=1.9214744567871094
+I0323 02:33:32.150957 125855627966016 logging_writer.py:48] [30779] l2_grads=0.5, l2_params=823.8119506835938, l2_updates=0.0008279573521576822, learning_rate=1.801560756575782e-05
+I0323 02:41:31.642717 125855619573312 logging_writer.py:48] [30779] valid_accuracy=0.70246, valid_accuracy_top_5=0.879781, valid_loss=1.2916233539581299
+I0323 03:00:44.086910 125919848728384 local.py:50] Created artifact [34893] Profile of type ArtifactType.URL and value None.
+I0323 03:01:12.293297 125919848728384 checkpoints.py:571] Saving checkpoint at step: 35001
+I0323 03:01:17.943035 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_35001
+I0323 03:01:17.960119 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_20001
+I0323 03:24:27.969560 125919848728384 checkpoints.py:571] Saving checkpoint at step: 40001
+I0323 03:24:33.387863 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_40001
+I0323 03:24:33.881629 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_25001
+I0323 03:47:43.628254 125919848728384 checkpoints.py:571] Saving checkpoint at step: 45001
+I0323 03:47:49.016192 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_45001
+I0323 03:47:49.051237 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_30001
+W0323 03:52:44.544917 1511708 bfc_allocator.cc:502] Allocator (GPU_0_bfc) ran out of memory trying to allocate 5.32GiB (rounded to 5708955904)requested by op 
+If the cause is memory fragmentation maybe the environment variable 'TF_GPU_ALLOCATOR=cuda_malloc_async' will improve the situation. 
+Current allocation summary follows.
+Current allocation summary follows.
+W0323 03:52:44.786715 1511708 bfc_allocator.cc:513] ***************************************_____________________________________________________________
+E0323 03:52:44.809259 1511708 pjrt_stream_executor_client.cc:2111] Execution of replica 0 failed: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 5.32GiB. [tf-allocator-allocation-error='']
+Traceback (most recent call last):
+  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py", line 68, in <module>
+    app.run(main=main)
+  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/app.py", line 70, in run
+    app.run(functools.partial(_run_main, main=main))
+  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/absl/app.py", line 308, in run
+    _run_main(main, args)
+  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/absl/app.py", line 254, in _run_main
+    sys.exit(main(argv))
+             ^^^^^^^^^^
+  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/app.py", line 111, in _run_main
+    main(rng=rng, config=config, workdir=workdir, writer=writer)
+  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py", line 58, in main
+    trainers.get_trainer(config.trainer_name)(
+  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer.py", line 465, in train
+    train_state, t_metrics, t_logs = train_step_pmapped(
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/pmap.py", line 72, in wrapped
+    outs = jitted_f(*flat_global_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 5.32GiB.

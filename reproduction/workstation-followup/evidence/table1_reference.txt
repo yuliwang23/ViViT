@@ -1,0 +1,24 @@
+DERIVED EXCERPT; full original and its copyright/permission notice are included at user/undergraduate/wfching25/HIP_Fusion/paper/concise_report_20260928/asp_reference.txt
+211: 
+212: 
+213:    At each boundary, the preceding kernel writes the FP32 feature                                                    Table 1: Accuracy comparison of different quantization im-
+214: map and its token-wise maximum values to HBM. The following                                                          plementations.
+215: kernel derives the quantization scale from the stored maximum
+216: values and quantizes the activations before the next INT8 matrix                                                      Method                 GEMM Precision                Scale                 GELU              Top-1 Acc.
+217: multiplication. This avoids a second maximum-value search and,                                                        FP32                            FP32                  –                 Exact                  71.33%
+218: more importantly, removes the need to retain the complete FP32                                                        Static INT8                     INT8                Fixed               Exact                  68.72%
+219:                                                                                                                       Dynamic INT8 (SW)               INT8              Per-token             Exact                  71.19%
+220: intermediate feature map in on-chip memory.                                                                           Dynamic INT8 (FPGA)             INT8              Per-token          Tanh Approx.              70.19%
+221: 
+222: 
+223: 2.3         Frame-Level Pipeline Scheduling
+224:                                                                                                                      the dynamic INT8 software model incurs only a 0.14-percentage-
+225: As shown in Fig. 3(d), a pipeline instance consists of four stages:
+258:                                                                                                                      ates the effects of SLR placement, HBM mapping, and the number
+259: 3.1         Quantization Accuracy and Memory                                                                         of pipeline instances. The reported end-to-end inference through-
+260:             Efficiency                                                                                               put includes CPU-side video preprocessing, embedding, Temporal
+261: Table 1 compares the accuracy of FP32, static INT8, and dynamic                                                      Encoder inference, data transfers, and FPGA Spatial Encoder ex-
+262: INT8 implementations in software and on FPGA. Static INT8 uses                                                       ecution. Separating two pipeline instances across SLRs improves
+263: offline-calibrated scales, whereas dynamic INT8 determines token-                                                    the throughput from 8.06 to 8.53 frame/s. Assigning a dedicated
+264: wise scales at runtime without calibration.                                                                          HBM bank to each instance further increases the throughput to 9.65
+265:    INT8 reduces the GEMM data size to 25% of FP32. Static INT8 in-                                                   frame/s. These results demonstrate the importance of SLR-aware

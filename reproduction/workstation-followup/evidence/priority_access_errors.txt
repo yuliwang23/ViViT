@@ -1,0 +1,10 @@
+rg: /media/tschen25: Permission denied (os error 13)
+rg: /media/root: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.claude/sessions: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.ssh: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.copilot: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/snap: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.local/share: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.nv: Permission denied (os error 13)
+rg: /user/undergraduate/rjchen25/.cache: Permission denied (os error 13)
+Additional unrelated directory denials omitted; full error count: 219

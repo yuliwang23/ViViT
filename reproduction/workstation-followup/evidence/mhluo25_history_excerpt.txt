@@ -1,0 +1,4 @@
+DERIVED EXCERPT; source: /user/undergraduate/mhluo25/.bash_history
+57: EXPERIMENT_DIR=/users/undergraduate/mhluo25/experiments/vivit_dynamic_int8_exact_gelu_20261019
+58: RUN_DIR=$(cat "$EXPERIMENT_DIR/latest_run.txt")
+59: tail -n 30 -F "$RUN_DIR/inference.log"

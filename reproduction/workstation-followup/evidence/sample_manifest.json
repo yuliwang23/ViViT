@@ -1,0 +1,10 @@
+{
+  "status": "missing historical paired tensors",
+  "sample_id": null,
+  "raw_logits": null,
+  "encoder_input": null,
+  "observed_shape": null,
+  "observed_layout": null,
+  "filename_rule": null,
+  "note": "No tensors generated. Historical prediction CSVs are supplemental evidence, not raw-logits / encoder-input samples."
+}

@@ -1,0 +1,510 @@
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/datasets.py:31:import scenic.projects.objectvivit.dataset_utils as objects_dataset_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/datasets.py:32:from scenic.projects.vivit.data.video_tfrecord_dataset import TFRecordDatasetFactory
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:15:I0309 20:23:14.301485 131305658287936 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:21:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:23:I0309 20:23:17.342412 131305658287936 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:29:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:36:W0309 20:23:17.821989 131305658287936 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:43:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:46:W0309 20:23:17.822144 131305658287936 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:477:I0309 20:23:36.344870 131305658287936 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1 with prefix checkpoint_
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:479:I0309 20:23:36.345527 131305658287936 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/share/checkpoint_114001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:485:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3], float32[1,2,400].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:492:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:502:I0309 20:58:31.448107 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:504:I0309 21:19:43.110873 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:507:I0309 21:41:10.413199 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:520:I0309 22:14:39.095632 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:521:I0309 22:14:39.443287 131305658287936 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:523:I0309 22:35:51.670396 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:524:I0309 22:35:51.682258 131305658287936 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:527:I0309 22:57:09.892444 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_30001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:528:I0309 22:57:10.037159 131305658287936 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:541:I0309 23:31:18.765801 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_35001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:542:I0309 23:31:18.830747 131305658287936 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:545:I0310 00:13:13.682249 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_40001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:546:I0310 00:13:13.834790 131305658287936 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:548:I0310 00:35:27.391012 131305658287936 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0309_1/checkpoint_45001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/dataset_utils.py:345:      in ViViT.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_sampling.py:16:r"""ObjectViViT finetuning experiments on Something-Something v2.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_sampling.py:30:  """Return the config of ObjectViViT experiment on Something-Something v2."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_sampling.py:120:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/README.md:3:This project implements ObjectViViT, which uses object detection results from
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/README.md:20:pip install -r scenic/projects/objectvivit/requirements.txt
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/README.md:32:python -m scenic.projects.objectvivit.main \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/README.md:33:  --config=scenic/projects/objectvivit/configs/ssv2_B16_object.py \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/dataset_lib/datasets.py:44:        'scenic.projects.vivit.data.video_tfrecord_dataset'
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:15:I0314 23:41:29.905034 139472693167936 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:21:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:23:I0314 23:41:32.895092 139472693167936 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:29:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:36:W0314 23:41:33.383839 139472693167936 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:43:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:46:W0314 23:41:33.383986 139472693167936 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:478:I0314 23:41:51.708266 139472693167936 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1 with prefix checkpoint_
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:479:I0314 23:41:51.708387 139472693167936 ricky_trainer_v2.py:335] restored model from pretrain checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:480:I0314 23:41:51.708510 139472693167936 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:490:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[2], float32[2,32,224,224,3], float32[2,400].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:497:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[2], float32[2,32,224,224,3].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:501:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py", line 68, in <module>
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:503:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/app.py", line 70, in run
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:505:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/absl/app.py", line 308, in run
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:507:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/absl/app.py", line 254, in _run_main
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:510:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/app.py", line 111, in _run_main
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:512:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py", line 58, in main
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:514:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer_v2.py", line 551, in train
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:517:  File "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer_v2.py", line 230, in _get_and_reduce_metrics
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:520:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/api.py", line 2931, in device_get
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:523:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/tree_util.py", line 369, in tree_map
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:526:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/tree_util.py", line 369, in <genexpr>
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:529:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/api.py", line 2892, in _device_get
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log:532:  File "/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/array.py", line 439, in __array__
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:52:from scenic.projects.objectvivit import model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:76:def get_vivit_config(variant: str) -> Dict[str, Any]:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:77:  """Returns config for ViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:345:  model_config = get_vivit_config(model_version)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:347:  vivit_model = model.ObjectViViT(**model_config)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:355:  _, params_jax = vivit_model.init_with_output(init_rngs, inputs, train=True)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/tools/convert_videomae_checkpoint.py:359:  logging.info('Loading VideoMAE ViViT weights')
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/object_attention.py:31:  """The same as vivit block. Supports object attention and masked tokens."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/trainer.py:35:from scenic.projects.objectvivit import optimizer_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/trainer.py:36:from scenic.projects.objectvivit import train_utils as custom_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:15:I0317 00:55:38.480366 126861538334528 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:21:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:23:I0317 00:55:41.604667 126861538334528 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:29:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:36:W0317 00:55:42.099780 126861538334528 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:43:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:46:W0317 00:55:42.099941 126861538334528 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:671:I0317 00:56:17.823576 126861538334528 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1 with prefix checkpoint_
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:672:I0317 00:56:17.823706 126861538334528 ricky_trainer.py:313] restored model from pretrain checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:673:I0317 00:56:17.823834 126861538334528 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1087:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3], float32[1,2,400].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1098:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1108:I0317 01:33:24.965656 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1110:I0317 01:57:25.352614 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1113:I0317 02:21:30.781998 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1126:I0317 02:54:26.826284 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1127:I0317 02:54:26.828895 126861538334528 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1130:I0317 03:18:33.402139 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1131:I0317 03:18:33.402678 126861538334528 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1133:I0317 03:42:35.507955 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_30001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1134:I0317 03:42:35.692089 126861538334528 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1148:I0317 04:15:56.059151 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_35001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1149:I0317 04:15:59.010316 126861538334528 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1151:I0317 04:40:00.356807 126861538334528 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_40001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log:1152:I0317 04:40:01.430604 126861538334528 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/DATA.md:1:# Setting up datasets for ObjectViViT
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/DATA.md:7:First, follow the [data instruction in ViViT](https://github.com/google-research/scenic/tree/main/scenic/projects/vivit/data)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/DATA.md:15:python scenic/projects/objectvivit/tools/add_orvit_bbox_to_tfrecord.py \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/DATA.md:21:Finally, update the data path `/path/to/ssv2.orvit_box/tfrecord` in the [config files](scenic/projects/objectvivit/configs).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:15:I0315 16:48:06.510477 123309142529856 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:21:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:23:I0315 16:48:09.572403 123309142529856 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:29:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:36:W0315 16:48:10.093492 123309142529856 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:43:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:46:W0315 16:48:10.093658 123309142529856 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:671:I0315 16:48:42.021243 123309142529856 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1 with prefix checkpoint_
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:672:I0315 16:48:42.021364 123309142529856 ricky_trainer.py:312] restored model from pretrain checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:673:I0315 16:48:42.021488 123309142529856 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1087:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3], float32[1,2,400].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1094:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1104:I0315 17:25:26.344767 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1106:I0315 17:48:18.788818 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1109:I0315 18:11:15.878786 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1122:I0315 18:43:27.201410 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1123:I0315 18:43:27.201914 123309142529856 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1126:I0315 19:06:25.163378 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1127:I0315 19:06:25.188713 123309142529856 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1129:I0315 19:29:17.351670 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_30001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1130:I0315 19:29:17.366257 123309142529856 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1143:I0315 20:01:21.696671 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_35001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1144:I0315 20:01:22.082888 123309142529856 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1147:I0315 20:24:21.268038 123309142529856 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_40001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log:1148:I0315 20:24:21.268556 123309142529856 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0314_1/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model_utils.py:15:"""Util functions for ViViT models."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model_utils.py:25:from scenic.projects.objectvivit.object_attention import ObjectBlock
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model_utils.py:134:  """The same as ViViT Transformer encoder block. Supports masked tokens."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:15:"""Main file for ObjectViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:24:from scenic.projects.objectvivit import model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:25:from scenic.projects.objectvivit import trainer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:27:import scenic.projects.objectvivit.datasets
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:34:  """"Selects Vivit model type."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:35:  if model_name == 'vivit_classification':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:36:    return model.ViViTModelWithObjects
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/main.py:43:  """Main function for the ViViT project."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:15:"""ViViT model with object-guided training.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:28:from scenic.projects.objectvivit import model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:29:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:30:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:33:class ObjectViViT(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:34:  """ViViT model with object information."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:94:    x_tokens, temporal_dims = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:181:class ViViTModelWithObjects(classification_model.ClassificationModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:191:    return ObjectViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:234:      vivit_transformer_key = 'Transformer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:238:    vivit_transformer_key = self.config.init_from.get(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:239:        'vivit_transformer_key', vivit_transformer_key)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:241:    logging.info('vivit_transformer_key: %s.', vivit_transformer_key)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:242:    if vivit_transformer_key in restored_train_state.params and (
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:243:        'encoder_norm' in restored_train_state.params[vivit_transformer_key]):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:246:      norm_parameters = restored_parameters[vivit_transformer_key].pop(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:263:          vivit_transformer_key].pop('posembed_input')
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:280:    return vivit_model_utils.initialise_from_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/model.py:286:        vivit_transformer_key=vivit_transformer_key)
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:15:I0322 23:46:29.037948 125919848728384 local.py:50] Created artifact Workdir of type ArtifactType.DIRECTORY and value /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:21:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:23:I0322 23:46:32.183896 125919848728384 datasets.py:108] On-demand import of dataset (video_tfrecord_dataset) from module (scenic.projects.vivit.data.video_tfrecord_dataset).
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:30:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:37:W0322 23:46:32.687733 125919848728384 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/autograph/impl/api.py:459: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with back_prop=False is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:44:WARNING:tensorflow:From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:47:W0322 23:46:32.687902 125919848728384 deprecation.py:50] From /user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/tensorflow/python/util/deprecation.py:660: calling map_fn_v2 (from tensorflow.python.ops.map_fn) with dtype is deprecated and will be removed in a future version.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:672:I0322 23:47:10.781270 125919848728384 checkpoints.py:1098] Found no checkpoint files in /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2 with prefix checkpoint_
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:673:I0322 23:47:10.781393 125919848728384 ricky_trainer.py:313] restored model from pretrain checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001.
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:674:I0322 23:47:10.781527 125919848728384 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/scenic-vivit/train/checkpoints/checkpoint_45001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1088:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3], float32[1,2,400].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1099:/user/undergraduate/rjchen25/miniconda3/envs/vivit_4/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1274: UserWarning: Some donated buffers were not usable: float32[1,2], float32[1,2,32,224,224,3].
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1109:I0323 00:23:53.689464 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1111:I0323 00:47:06.558594 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1114:I0323 01:10:24.592077 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1127:I0323 01:42:45.812784 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1128:I0323 01:42:45.813225 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_5001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1131:I0323 02:06:04.766189 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1132:I0323 02:06:04.766626 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_10001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1134:I0323 02:29:18.766361 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_30001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1135:I0323 02:29:19.207961 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_15001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1149:I0323 03:01:17.943035 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_35001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1150:I0323 03:01:17.960119 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_20001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1152:I0323 03:24:33.387863 125919848728384 checkpoints.py:490] Saved checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_40001
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log:1153:I0323 03:24:33.881629 125919848728384 checkpoints.py:436] Removing checkpoint at /user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/checkpoint_25001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_baseline.py:97:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/optimizer_utils.py:53:  if config.model_name not in {'vivit_classification'}:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_object.py:16:r"""ObjectViViT finetuning experiments on Something-Something v2.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_object.py:30:  """Return the config of ObjectViViT experiment on Something-Something v2."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/objectvivit/configs/ssv2_B16_object.py:115:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vid2seq/README.md:36:Additionally, preprocess the dataset in the similar way as done by the ViViT project [here](https://github.com/google-research/scenic/tree/main/scenic/projects/vivit/data/data.md).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vid2seq/datasets/dense_video_captioning_tfrecord_dataset.py:29:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/avatar/datasets/av_asr_tfrecord_dataset.py:35:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/train_utils.py:34:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/train_utils.py:121:        model_flat[m_key] = vivit_model_utils.interpolate_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/model_utils.py:24:from scenic.projects.vivit import model_utils as vivit_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/model_utils.py:282:    restored_posemb_grid = vivit_utils.interpolate_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:25:from scenic.projects.vivit import model_utils as vivit_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:29:# Shared utils with ViViT
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:30:central_frame_initializer = vivit_utils.central_frame_initializer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:31:average_frame_initializer = vivit_utils.average_frame_initializer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:32:tile_positional_embeddings = vivit_utils.tile_positional_embeddings
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/model_utils.py:324:        # Deflates a ViViT 3D embedder to work with 2D spectrogram inputs.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/datasets/dataset_factory.py:26:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/eval_utils.py:33:from scenic.projects.vivit import evaluation_lib as vivit_evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/eval_utils.py:291:  This function is branched from third_party/py/scenic/projects/vivit/google/\
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/eval_utils.py:292:  train_utils.py. The input batch is different from ViViT and supports
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/unloc/eval_utils.py:483:      vivit_evaluation_lib.compute_mean_average_precision(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:34:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:35:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:645:            eval_logits.append(vivit_train_utils.to_cpu(logits_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:646:            eval_labels.append(vivit_train_utils.to_cpu(labels_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:697:            test_logits.append(vivit_train_utils.to_cpu(logits_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/trainer.py:698:            test_labels.append(vivit_train_utils.to_cpu(labels_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/pointcloud/segmentation_trainer.py:34:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/README.md:35:Additionally, pre-process the training dataset in the same way as done by the ViViT project [here](https://github.com/google-research/scenic/tree/main/scenic/projects/vivit/data/data.md). Spectrograms must be
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/avatar/generation_trainer.py:145:  if config.model.encoder_model == 'vivit':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/avatar/generation_trainer.py:264:  if config.model.encoder_model == 'vivit':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/avatar/generation_trainer.py:306:  if config.model.encoder_model == 'vivit':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/avatar/generation_trainer.py:546:  if config.model.encoder_model == 'vivit':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mbt/datasets/audiovisual_tfrecord_dataset.py:30:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py:15:r"""ViViT-Base Unfactorised.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py:33:  config.experiment_name = 'vivit_base_kinetics400_im21k'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py:87:  # Model: ViViT-B
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py:88:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py:110:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/main.py:41:  """Main function for the ViViT project."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/trainer.py:39:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/trainer.py:162:  # We clip gradients before pmean in ViViT and AViT and after in ViT,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/trainer.py:515:      elif config.init_from.get('init_from_vivit', False):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/trainer.py:520:        train_state = model.init_from_vivit_train_state(  # pytype: disable=attribute-error
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/README.md:17:The following command will install the required packages for ViViT:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/README.md:27:and [ViViT](https://github.com/google-research/scenic/tree/main/scenic/projects/vivit)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model.py:27:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model.py:487:      view_tokens, _ = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model.py:691:class MTVClassificationModel(vivit_model.ViViTClassificationModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model.py:781:    vivit_model.ViViTMultiHeadClassificationModel, MTVClassificationModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model.py:785:  first parent, which is ViViTMultiHeadClassificationModel in this case. For
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py:15:r"""ViViT Base Factorised Encoder model.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py:31:  config.experiment_name = 'vivit_kinetics400_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py:85:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py:115:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py:15:r"""ViVIT Large Factorised Encoder.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py:31:  config.experiment_name = 'vivit_large_factorised_encoder_num_frames_im21k'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py:85:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py:114:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:1:"""ViViT 批量推理和準確率統計（支持自定義 label2idx 映射）。"""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:29:flags.DEFINE_string("checkpoint_path", None, "Path to ViViT checkpoint")
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:33:flags.DEFINE_string("output_dir", "./vivit_results", "Output directory for results")
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:262:def load_vivit_model(checkpoint_path: str, config: ml_collections.ConfigDict):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:281:def vivit_forward_pass(batch: jnp.ndarray, params, model_state, flax_model,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:339:    logits = vivit_forward_pass(batch, params, model_state, flax_model)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:375:  params, model_state = load_vivit_model(checkpoint_path, config)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:381:  from scenic.projects.vivit import model as vivit_model_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:382:  flax_model = vivit_model_lib.get_model_cls(config.model_name)(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:510:      'model_name': 'vivit_classification',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:563:  --checkpoint_path=/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001 \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:567:  --output_dir=./vivit_results \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:15:"""Main file for ViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:25:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:26:from scenic.projects.vivit import trainer as vivit_trainer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:34:  if trainer_name == 'vivit_trainer':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:35:    return vivit_trainer.train
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:41:  """Main function for the ViViT project."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py:42:  model_cls = vivit_model.get_model_cls(config.model_name)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model_utils.py:24:from scenic.projects.vivit import model_utils as vivit_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model_utils.py:152:  This function is adapted from scenic.projects.vivit.google.model_utils. Here,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model_utils.py:239:          vivit_utils.init_posemb(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model_utils.py:250:          vivit_utils.init_posemb(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/model_utils.py:338:          vivit_utils.init_posemb(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/train_utils.py:15:"""Training Utilities for ViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:1:ViViT: A Video Vision Transformer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:3:![ViViT: A Video Vision Transformer](data/vivit.png)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:5:ViViT is a family of pure-transformer based models for video classification.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:6:ViViT achieved state-of-the-art results on 5 different public datasets.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:10:The following command will install the required packages for ViViT:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:12:$ pip install -r scenic/projects/vivit/requirements.txt
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:15:ViViT models and training jobs are defined by [configuration files](configs).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:23:An example command-line to train ViViT-B/16x2 Factorised Encoder on Kinetics
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:24:using this [config file](configs/kinetics400/vivit_base_factorised_encoder.py)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:28:$ python -m scenic.projects.vivit.main \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:29:  --config=scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:30:  --workdir=vivit_base_factorised_encoder/
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:36:The following table contains pretrained ViViT models trained on various datasets.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:42:"FE" refers to ViViT Factorised Encoder models, as described in the [paper](https://arxiv.org/abs/2103.15691).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:49:| ViViT-B/16x2    | Kinetics 400  | 79.9           | 4x3   | [configs/kinetics400/vivit_base_k400.py](configs/kinetics400/vivit_base_k400.py)                                   | [Checkpoint](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_400/vivit_base_16x2_unfactorized/checkpoint) [SavedModel](https://storage.cloud.google.com/scenic-bucket/vivit/kinetics_400/vivit_base_16x2_unfactorized/saved_model.zip) |
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:50:| ViViT-B/16x2 FE | Kinetics 400  | 78.4           | 4x3   | [configs/kinetics400/vivit_base_factorised_encoder.py](configs/kinetics400/vivit_base_factorised_encoder.py)       | [Checkpoint](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_400/vivit_base_16x2_fe/checkpoint) [SavedModel](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_400/vivit_base_16x2_fe/saved_model.zip)                       |
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:51:| ViViT-L/16x2 FE | Kinetics 400  | 80.3           | 4x3   | [configs/kinetics400/vivit_large_factorised_encoder.py](configs/kinetics400/vivit_large_factorised_encoder.py)     | [Checkpoint](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_400/vivit_large_16x2_fe/checkpoint) [SavedModel](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_400/vivit_large_16x2_fe/saved_model.zip)                     |
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:52:| ViViT-L/16x2 FE | Kinetics 600  | 81.6           | 4x3   | [configs/kinetics600/vivit_large_factorised_encoder.py](configs/kinetics600/vivit_large_factorised_encoder.py)     | [Checkpoint](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_600/vivit_large_16x2_fe/checkpoint) [SavedModel](https://storage.googleapis.com/scenic-bucket/vivit/kinetics_600/vivit_large_16x2_fe/saved_model.zip)                     |
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:53:| ViViT-L/16x2 FE | Epic Kitchens | 43.6           | 4x1   | [configs/epic_kitchens/vivit_large_factorised_encoder.py](configs/epic_kitchens/vivit_large_factorised_encoder.py) | [Checkpoint](https://storage.googleapis.com/scenic-bucket/vivit/epic_kitchens/vivit_large_16x2_fe/checkpoint) [SavedModel](https://storage.googleapis.com/scenic-bucket/vivit/epic_kitchens/vivit_large_16x2_fe/saved_model.zip)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:60:- [Keras](https://keras.io/examples/vision/vivit/) by [Aritra Roy Gosthipaty](https://twitter.com/ariG23498) and [Ayush Thakur](https://twitter.com/ayushthakur0)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:64:If you use ViViT, please use the following BibTeX entry.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:67:@InProceedings{arnab2021vivit,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md:68:  title={ViViT: A Video Vision Transformer},
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:15:"""Training Script for ViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:32:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:33:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:74:  is_multilabel_model = (config.model_name == 'vivit_multilabel_classification')
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:146:          vivit_train_utils.train_step,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:159:          vivit_train_utils.eval_step,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:177:            vivit_train_utils.test_step,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:296:            eval_logits.append(vivit_train_utils.to_cpu(logits_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:297:            eval_labels.append(vivit_train_utils.to_cpu(labels_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:300:            confusion_matrices.append(vivit_train_utils.to_cpu(conf_matrix))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:314:            conf_matrix_image = vivit_train_utils.render_confusion_matrices(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py:316:            conf_matrix_unnorm = vivit_train_utils.render_confusion_matrices(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/README.md:11:[ViViT](https://arxiv.org/pdf/2103.15691.pdf).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:6:#from scenic.projects.vivit import configs
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:7:from scenic.projects.vivit.model import SpaceTimeViViT
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:9:from scenic.projects.vivit.configs.kinetics400 import vivit_base_factorised_encoder as config_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:95:# Step 3: Build ViViT model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:99:model = SpaceTimeViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:120:checkpoint_dir = r"/users/undergraduate/rjchen25/share/checkpoint_mhl"
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py:72:  config.experiment_name = 'vivit_k400_classification-vit'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py:119:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py:128:  config.pretrain_checkpoint.checkpoint_path = "/users/undergraduate/rjchen25/scenic-vivit/checkpoint"
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py:177:  config.init_from.checkpoint_path = '/users/undergraduate/rjchen25/test_scenic/scenic/scenic/projects/vivit/checkpoints/test0/'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:1:"""ViViT 批量推理和準確率統計（支持自定義 label2idx 映射）。"""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:28:flags.DEFINE_string("checkpoint_path", None, "Path to ViViT checkpoint")
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:32:flags.DEFINE_string("output_dir", "./vivit_results", "Output directory for results")
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:261:def load_vivit_model(checkpoint_path: str, config: ml_collections.ConfigDict):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:280:def vivit_forward_pass(batch: jnp.ndarray, params, model_state, flax_model,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:338:    logits = vivit_forward_pass(batch, params, model_state, flax_model)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:374:  params, model_state = load_vivit_model(checkpoint_path, config)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:380:  from scenic.projects.vivit import model as vivit_model_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:381:  flax_model = vivit_model_lib.get_model_cls(config.model_name)(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:509:      'model_name': 'vivit_classification',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:562:  --checkpoint_path=/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001 \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:566:  --output_dir=./vivit_results \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/polyvit_base_model.py:31:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/polyvit_base_model.py:170:        (vivit_model_utils.joint_accuracy(logits, one_hot_targets, class_splits,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/polyvit_base_model.py:174:        (vivit_model_utils.joint_top_k(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/video_tfrecord_dataset.py:33:from scenic.projects.vivit.data import file_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model.py:213:  def init_from_vivit_train_state(self,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model.py:219:    """Updates the train_state with data from restored_train_state (ViViT)."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model.py:221:    return model_utils.initialize_from_vivit_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py:15:r"""ViViT-Large Factorised Encoder Something-Something v2.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py:30:  config.experiment_name = 'vivit_large_fe_ssv2'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py:93:  # Model: ViViT-Large Factorized Encoder.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py:94:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py:125:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:15:"""ViViT: Vision Transformer for Video."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:36:from scenic.projects.vivit import model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:42:  """"Selects Vivit model type."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:43:  if model_name == 'vivit_multilabel_classification':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:44:    return ViViTMultilabelClassificationModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:45:  elif model_name == 'vivit_classification':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:46:    return ViViTClassificationModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:47:  elif model_name == 'vivit_multihead_classification':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:48:    return ViViTMultiHeadClassificationModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:63:ViViT_CLASSIFICATION_METRICS_BASIC = immutabledict({
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:70:ViViT_CLASSIFICATION_METRICS = immutabledict({
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:71:    **ViViT_CLASSIFICATION_METRICS_BASIC,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:453:class ViViT(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:563:class SpaceTimeViViT(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:665:class ViViTClassificationModel(ClassificationModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:676:      return ViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:698:      # TODO(dehghani): Rewrite this as a type of attention in ViViT Encoder.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:699:      return SpaceTimeViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:736:    metrics = ViViT_CLASSIFICATION_METRICS
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:738:      metrics = ViViT_CLASSIFICATION_METRICS_BASIC
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:756:      vivit_transformer_key = 'Transformer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:758:      vivit_transformer_key = 'SpatialTransformer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:767:        vivit_transformer_key=vivit_transformer_key)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:770:class ViViTMultilabelClassificationModel(vit.ViTMultiLabelClassificationModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py:781:      return ViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:26:import scenic.projects.vivit.model_utils as vivit_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:70:          # Initializing the middle frame embedding as in ViViT.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:187:        # Initializing the middle frame embedding as in ViViT.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:203:def initialize_from_vivit_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:209:  """Initializes PolyViT with ViViT body."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:381:          restored_posemb_grid = vivit_utils.interpolate_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:385:          restored_posemb_grid = vivit_utils.tile_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:392:          restored_posemb_grid = vivit_utils.interpolate_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/model_utils.py:395:          restored_posemb_grid = vivit_utils.tile_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/tests/test_video_tfrecord_dataset.py:22:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:15:"""Model utils for ViViT."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:302:    vivit_transformer_key: str = 'Transformer',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:319:    vivit_transformer_key: The key used for storing the subtree in the
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:364:      key_to_load = vivit_transformer_key
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:682:    # Default ViViT.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py:691:    if hparams.get('model_variant', 'vivit') == 'space_time_vivit':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/main.py:24:from scenic.projects.vivit import trainer as vivit_trainer
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/main.py:39:  if config.trainer_name == 'vivit_trainer':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/main.py:40:    # ViViT trainer is not in the central Scenic registry for trainers.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/main.py:41:    trainer = vivit_trainer.train
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py:15:r"""ViViT Factorised Encoder model.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py:31:  config.experiment_name = 'vivit_large_factorised_encoder'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py:85:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py:114:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:38:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:39:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:491:      x, temporal_dimensions = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:765:        metrics=vivit_model.ViViT_CLASSIFICATION_METRICS)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:813:          # TODO(aarnab): Adapt config as its different to ViVIT. Unify the two.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/token_learner/model.py:820:          vivit_model_utils.init_posemb(params[m_key], m_params, model_cfg,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py:15:r"""ViViT Factorised Encoder model for Epic Kitchens.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py:30:  config.experiment_name = 'vivit_large_factorised_encoder_ek'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py:98:  config.model_name = 'vivit_multihead_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py:130:  config.trainer_name = 'vivit_trainer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:15:"""Tests for the ViViT classification train script."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:32:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:33:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:39:class ViViTClassificationTrainerTest(parameterized.TestCase):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:43:    super(ViViTClassificationTrainerTest, self).setUp()
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:52:    super(ViViTClassificationTrainerTest, self).tearDown()
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:98:            vivit_train_utils.eval_step,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py:111:        confusion_matrices.append(vivit_train_utils.to_cpu(confusion_matrix))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/train_utils.py:28:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/train_utils.py:209:    confusion_matrix = vivit_train_utils.get_confusion_matrix(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/inf_log/inf_0309_2.log:17:I0310 23:47:40.934687 140024211535040 checkpoints.py:1108] Restoring legacy Flax checkpoint from /users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:35:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:36:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:391:            eval_logits.append(vivit_train_utils.to_cpu(logits_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:392:            eval_labels.append(vivit_train_utils.to_cpu(labels_batch))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:395:            confusion_matrices.append(vivit_train_utils.to_cpu(conf_matrix))
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:409:            conf_matrix_image = vivit_train_utils.render_confusion_matrices(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/trainer.py:411:            conf_matrix_unnorm = vivit_train_utils.render_confusion_matrices(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py:15:"""Tests for metrics specific to ViViT (ie pairwise accuracy)."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py:20:from scenic.projects.vivit import evaluation_lib
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py:21:from scenic.projects.vivit import model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py:25:  """Tests evaluation metrics specific to ViViT model."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/layers.py:30:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/layers.py:484:      `central_frame_initializer` (which is the best performing one in ViViT),
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/layers.py:511:    x = vivit_model.embed_3d_patch(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/mtv/README.md:21:To pre-process these datasets, follow the same steps as ViViT outlined [here](https://github.com/google-research/scenic/blob/main/scenic/projects/vivit/data/data.md).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:15:"""ViViT model for MAE pretraining."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:31:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:32:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:35:class ViViT(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:38:    The differences to the scenic.project.vivit.model.ViViT are that:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:105:      x_tokens, temporal_dims = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:144:    x_tokens_encoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:210:class ViViTMaskedAutoencoder(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:213:    The differences to the scenic.project.vivit.model.ViViT are that:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:268:    x_tokens, temporal_dims = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:327:    x_unmasked_encoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:382:    x_decoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:410:class ViViTMaskedAutoencoderModel(base_model.MaskedFeatureRegressionModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:420:    return ViViTMaskedAutoencoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:456:    return vivit_model_utils.initialise_from_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:464:class ViViTMAEClassificationFinetuningModel(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:472:    return ViViT(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:511:      vivit_transformer_key = 'Transformer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:513:      vivit_transformer_key = 'SpatialTransformer'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:552:    return vivit_model_utils.initialise_from_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit.py:558:        vivit_transformer_key=vivit_transformer_key)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/tests/test_mbt.py:62:    """Tests the output shapes of the ViViT model are correct."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/optimizer_utils.py:56:      'vit_classification_mae', 'vivit_classification_mae',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/optimizer_utils.py:57:      'vivit_multimodal_classification', 'mbt_classification',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/optimizer_utils.py:58:      'vivit_multimodal_multiclassification', 'mbt_multilabel_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/configs/vggsound/pretrain.py:70:  config.model_name = 'vivit_multimodal_masked_autoencoder'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/my_config/UCF101_config_0222.py:72:  config.experiment_name = 'vivit_ucf101_classification-vit'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/my_config/UCF101_config_0222.py:119:  config.model_name = 'vivit_classification'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/my_config/UCF101_config_0222.py:175:  config.init_from.checkpoint_path = '/user/undergraduate/rjchen25/scenic/scenic/projects/vivit/checkpoints/test1/'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/README.md:41:*   [ViViT](vivit)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/README.md:43:    > ViViT is a family of pure-transformer based models for video
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/README.md:145:*   [ObjectViViT](objectvivit)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/README.md:147:    > ObjectViViT uses object detection results from external object detectors
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:20:from scenic.projects.av_mae import vivit
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:21:from scenic.projects.av_mae import vivit_multimodal
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:23:from scenic.projects.vivit import model as baseline_vivit
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:36:  elif model_name == 'vivit_masked_autoencoder':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:37:    return vivit.ViViTMaskedAutoencoderModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:38:  elif model_name == 'vivit_classification':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:39:    return baseline_vivit.ViViTClassificationModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:40:  elif model_name == 'vivit_classification_mae':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:41:    return vivit.ViViTMAEClassificationFinetuningModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:42:  elif model_name == 'vivit_multimodal_masked_autoencoder':
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/registry.py:43:    return vivit_multimodal.ViViTMultiMaskedAutoencoderModel
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/datasets/audiovisual_tfrecord_dataset.py:17:Forked from scenic/projects/vivit/data/video_tfrecord_dataset.py
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/datasets/audiovisual_tfrecord_dataset.py:36:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/configs/audioset/pretrain.py:36:  config.experiment_name = 'vivit-mae-audioset'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/configs/audioset/pretrain.py:79:  config.model_name = 'vivit_multimodal_masked_autoencoder'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:28:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:39:  model_cls = vivit_model.get_model_cls(config.model_name)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:71:export PYTHONPATH=/user/undergraduate/rjchen25/scenic-vivit/scenic:$PYTHONPATH
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:73:  --config="/user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2/QAT_config_0317_2.py" \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:74:  --workdir=/user/undergraduate/rjchen25/scenic-vivit/train/train_0317_2 > /user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log 2>&1
+/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py:76:python scenic/main.py   --config=/user/undergraduate/rjchen25/scenic-vivit/train/train_0312_1/my_config_0312.py --workdir=/user/undergraduate/rjchen25/scenic-vivit/train/train_0312_1 > /user/undergraduate/rjchen25/scenic-vivit/record/train_0312_1.log 2>&1
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/verbs_in_action/tfrecord_dataset.py:29:from scenic.projects.vivit.data import video_tfrecord_dataset
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:37:from scenic.projects.vivit import model_utils as vivit_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:861:            (vivit_utils.joint_accuracy(logits, one_hot_targets, class_splits,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:865:            (vivit_utils.joint_top_k(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:1436:        restored_posemb_grid = vivit_utils.tile_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:1465:          restored_posemb_grid = vivit_utils.tile_positional_embeddings(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/mbt.py:1499:        # Deflates a ViViT 3D embedder to work with 2D spectrogram inputs.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:40:from scenic.projects.vivit import train_utils as vivit_train_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:344:      'vivit_multimodal_multilabel_classification',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:565:          logits_batch_in_cpu = vivit_train_utils.to_cpu(logits_batch)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:566:          labels_batch_in_cpu = vivit_train_utils.to_cpu(labels_batch)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:704:            t_logits_in_cpu = vivit_train_utils.to_cpu(t_logits)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:705:            t_labels_in_cpu = vivit_train_utils.to_cpu(t_labels)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:15:"""ViViT model for multimodal masked pretraining."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:31:from scenic.projects.vivit import model as vivit_model
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:32:from scenic.projects.vivit import model_utils as vivit_model_utils
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:42:class ViViTMultiMaskedAutoencoder(nn.Module):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:43:  """ViViT model for Multi-Modality Masked AutoEncoder.
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:226:      decoder = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:260:      decoder = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:283:        x_decoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:519:      x_unmasked_encoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:541:    encoder = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:576:    encoder = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:606:      x_unmasked_encoded = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:622:    encoder_concat = vivit_model.Encoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:715:      x_tokens, _ = vivit_model.temporal_encode(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:736:class ViViTMultiMaskedAutoencoderModel(base_model.MaskedFeatureRegressionModel):
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:737:  """ViViT model for multi-modalitymasked autoencoder pretraining."""
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:762:    return ViViTMultiMaskedAutoencoder(
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/vivit_multimodal.py:804:    return vivit_model_utils.initialise_from_train_state(
+/user/undergraduate/rjchen25/scenic-vivit/simclr/colabs/intriguing_properties/digits_on_tf_flowers.ipynb:177:            "image/png": "iVBORw0KGgoAAAANSUhEUgAAAOsAAADrCAYAAACICmHVAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEgAACxIB0t1+/AAAADh0RVh0U29mdHdhcmUAbWF0cGxvdGxpYiB2ZXJzaW9uMy4yLjIsIGh0dHA6Ly9tYXRwbG90bGliLm9yZy+WH4yJAAAgAElEQVR4nOy9aextS3bY9VtVe+9z/uMd3n33vXff69mm6Ti26VhODNhJEEJWhJQPQYIIPoJAisQXEORTQJEQYhAiSCiIKAwBKxZCCYPjEBkldrctdzvuxE63e55ed7/5zv/pnD1ULT7UuPc5/+u+j0hg6dW953/22UPVqlVrrlW1RVX5oHxQPij//y/m/2sAPigflA/KD1c+YNYPygflD0j5gFk/KB+UPyDlA2b9oHxQ/oCUD5j1g/JB+QNSPmDWD8oH5Q9IaZ7n5vXJLT2+cw+RdEbK33 [... omitted end of long line]
+/user/undergraduate/rjchen25/environment.yml:1:name: vivit_4
+/user/undergraduate/rjchen25/environment.yml:204:prefix: /user/undergraduate/rjchen25/miniconda3/envs/vivit_4
+/user/undergraduate/rjchen25/scenic-vivit/README.md:46:* [ViViT: A Video Vision Transformer](https://arxiv.org/abs/2103.15691)

@@ -1,0 +1,354 @@
+    A Quantization-Aware Frame-Pipelined FPGA Accelerator for
+                      Video Transformers
+                    Min-Hua Luo∗                                                 Ding-Ting Wang∗                                                                            Ruei-Jhuo Chen∗
+         National Tsing Hua University                                   National Tsing Hua University                                                          National Tsing Hua University
+                Hsinchu, Taiwan                                                Hsinchu, Taiwan                                                                        Hsinchu, Taiwan
+        janetjanet817@gapp.nthu.edu.tw                                  wdt20050802@gapp.nthu.edu.tw                                                               rezortchen@gmail.com
+
+                                                     Yu-Li Wang∗                                         Chih-Tsun Huang†
+                                         National Tsing Hua University                            National Tsing Hua University
+                                               Hsinchu, Taiwan                                          Hsinchu, Taiwan
+                                             yuli21128@gmail.com                                    cthuang@cs.nthu.edu.tw
+
+Abstract                                                                                                                                                12 x Temporal Encoders                           MLP Head
+                                                                                                                                                                                                                     Predicted
+                                                                                                                                                                                                                       Class
+
+
+
+
+                                                                                                      Embedding
+                                                                                                       Positional
+Video Transformers provide strong performance for video recog-                                                        0
+                                                                                                                                  C
+                                                                                                                                  L      1                        2                          N
+                                                                                                                                  S
+nition but incur substantial computation and memory costs. This
+paper presents an integrated CPU–FPGA accelerator for end-to-end                                                                                                                 PCIe
+
+
+ViViT Factorised Encoder (ViViT-FE) inference, with a quantization-                                                                          Spatial Encoders          Spatial Encoders          Spatial Encoders   Alveo U280
+                                                                                                HOST (CPU)
+                                                                                                                                                                                                                       FPGA
+aware FPGA architecture that accelerates the computationally in-
+                                                                                                                                                                                 PCIe
+tensive Spatial Encoder. The proposed architecture employs dy-
+
+
+                                                                                                                    Tubelet+Positional
+namic INT8 quantization with concurrent token-wise scale extrac-                                                                             C                         C                         C
+
+
+
+
+                                                                                                                       Embedding
+                                                                                                                                         0   L   1         N       0   L     1          N    0   L   1         N
+                                                                                                                                             S                         S                         S
+tion. Kernel boundaries are aligned with quantization synchroniza-
+tion points to reduce FP32 buffering, while frame-level pipelin-                                                                                                           Embed to tokens
+
+ing overlaps computation with HBM transfers across independent
+frames. Six pipeline instances are distributed across three SLRs on
+                                                                                                                                                                                                 x16 frames
+an AMD Alveo U280. Experimental results on Kinetics-400 show a
+1.14-percentage-point Top-1 accuracy degradation from the FP32
+baseline, while the implementation achieves an end-to-end ViViT-                                Figure 1: ViViT-FE architecture and CPU–FPGA system par-
+FE throughput of 19.16 frame/s at 234.3 MHz.                                                    titioning.
+ACM Reference Format:
+Min-Hua Luo, Ding-Ting Wang, Ruei-Jhuo Chen, Yu-Li Wang, and Chih-
+Tsun Huang. 2027. A Quantization-Aware Frame-Pipelined FPGA Accelera-
+tor for Video Transformers . In Proceedings of 32nd Asia and South Pacific                      frame-level representations are then processed by 12 Temporal
+Design Automation Conference (ASP-DAC ’27). ACM, New York, NY, USA,
+                                                                                                Encoder blocks and the MLP classification head.
+4 pages. https://doi.org/XXXXXXX.XXXXXXX
+                                                                                                   In our CPU–FPGA system, the CPU performs video preprocess-
+                                                                                                ing, embedding, Temporal Encoder inference, and transfer manage-
+1     Introduction
+                                                                                                ment, while the FPGA accelerates the computationally intensive
+Video recognition is an important task for understanding human                                  Spatial Encoder. The Spatial and Temporal Encoders process ten-
+actions and interactions in real-world video. Following the success                             sors of 16 × 197 × 768 and 17 × 768, respectively, motivating this
+of Vision Transformers (ViTs) [2, 3], ViViT [1] extends Transformer-                            heterogeneous partition and allowing FPGA resources to focus on
+based modeling to video recognition. We adopt the ViViT Factorised                              the dominant spatial workload.
+Encoder (ViViT-FE), which separately models spatial and temporal                                   Existing FPGA Transformer accelerators exploit parallelism, pipelin-
+information. As illustrated in Fig. 1, each of 16 frames is indepen-                            ing, and data reuse [7, 8], but primarily target image-based ViTs
+dently processed by 12 Spatial Encoder blocks, and the resulting                                rather than the substantially heavier video workload. For Video
+∗ These authors contributed equally to this work.                                               Transformers, Spatio-Temporal Tubelet Merging (STTM) [6] re-
+† Corresponding author.                                                                         duces computation by merging redundant tubelets within and
+                                                                                                across video frames, while CMC [9] exploits temporal and spatial
+Permission to make digital or hard copies of all or part of this work for personal or
+classroom use is granted without fee provided that copies are not made or distributed           redundancy through CODEC-assisted matrix condensing. These
+for profit or commercial advantage and that copies bear this notice and the full citation       approaches reduce computation through algorithm-level modifica-
+on the first page. Copyrights for components of this work owned by others than the              tions. In contrast, we preserve the dense ViViT-FE token structure
+author(s) must be honored. Abstracting with credit is permitted. To copy otherwise, or
+republish, to post on servers or to redistribute to lists, requires prior specific permission   and exploit the independence of frame-wise spatial processing to
+and/or a fee. Request permissions from permissions@acm.org.                                     pipeline different frames across hardware stages.
+ASP-DAC ’27, Tokyo, Japan                                                                          Quantization provides a complementary means of reducing arith-
+© 2027 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ACM ISBN 978-1-4503-XXXX-X/2018/06                                                              metic cost and memory traffic. Token-wise dynamic activation
+https://doi.org/XXXXXXX.XXXXXXX                                                                 quantization has been applied to Transformer inference [10], but
+ASP-DAC ’27, January 25–28, 2027, Tokyo, Japan                                                                                                                                                               Luo et al.
+
+
+                                                                                      Packed Softmax Row                   FIFO          SA_Result                                                Output_X
+                                                                                       FIFO INT8/BRAM                   512-bit/BRAM     FP32/HBM                                                INT8/URAM
+                                                                                      Dynamic Quantization             Dequantization                                                                 a
+                                                                                                Softmax                 SV GEMM                                     No Extra
+                                                                                                                                                                                           Dynamic Quantization
+                                                                                              Score                                                          Maximum-Search Pass
+                                                                                                                                       No Full N x N
+                                                  +                                     Line Buffer (FP32)           VT_buffer
+                                                                                                                                    Softmax/Score Matrix
+      Dequantization                                                                                                 (One Head)                                Token-Sized FP32              Line Buffer (FP32)
+                                                                                          Dequantization             INT8/BRAM                                     Line Buffer             b1 b2 b3
+
+          FFN2                               Multilayer
+                                             Perceptron                                    QKT GEMM                      FIFO
+       Token-Wise                                                                                                                                             Concurrent Max-Abs
+                                                                                                                                                                   Reduction
+                                                                                                                                                                                        New Data Comparator         Max
+        Dynamic                                                                             Q              K               V
+       Quantization                                                                    (One Head) (One Head) (One Head)
+                                             LayerNorm                                 INT8/BRAM INT8/BRAM INT8/BRAM
+                                                                                                                                                                                               Dequantization
+          GELU                                                                            FIFO            FIFO           FIFO
+                                                  +               On-Chip Weight
+                                                                     Storage:           GEMM           GEMM             GEMM                                                                Matrix Multiplication
+                                                                 O(3D2) -> O(3Ddh)                                                                                   Weight
+      Dequantization                                                                                                                                       123 4
+                                                                                                                                                                   INT8/URAM
+                                             Multi-Head
+          FFN1                              Self-Attention
+                                                                                        WQ_tile        WK_tile         WV_tile
+                                                                                                                                         Input_X
+       Token-Wise                                                                     (One Head) (One Head) (One Head)
+                                                                                                                                       INT8/URAM
+        Dynamic                                                                       INT8/URAM INT8/URAM INT8/URAM
+       Quantization                          LayerNorm
+                                                                                          FIFO            FIFO           FIFO                                                                      Input_X
+                                                                                                                                       LayerNorm
+                                                                                       512-bit/BRAM   512-bit/BRAM   512-bit/BRAM                                                                INT8/URAM
+                                                                                                                                                                                                      b
+                                                                                          WQ       WK       WV                         Input_MHA                                                      a
+                                                                                       INT8/HBM INT8/HBM INT8/HBM                      FP32/HBM
+
+            (a) Mixed-precision Transformer block architecture                       (b) Head-major MSA dataflow and memory organization                            (c) Token-wise dynamic quantization architecture
+
+
+
+                                     Figure 2: Quantized Transformer architecture and hierarchical MSA dataflow.
+
+
+runtime scale extraction introduces synchronization and interme-         storage from 3𝐷 2 to 3𝐷𝑑ℎ , where 𝐷 is the embedding dimension
+diate buffering in tiled and multi-head FPGA dataflows.                  and 𝑑ℎ is the dimension of each attention head.
+   Based on these observations, we propose an integrated CPU–                Within each head, 𝑄 and 𝐾 are stored in BRAM, while 𝑉 is
+FPGA accelerator for end-to-end ViViT-FE inference, with a quantization- stored in transposed form for subsequent attention computation.
+aware FPGA architecture for the Spatial Encoder without token or         The 𝑄𝐾 𝑇 scores are processed by Softmax row by row to produce
+tubelet reduction. Token-wise scale extraction is overlapped with        the attention weights 𝑆. Each row of 𝑆 is immediately quantized and
+computation, while kernel boundaries are aligned with quantiza-          streamed through a packed FIFO to the INT8 𝑆𝑉 GEMM, avoiding
+tion synchronization points to reduce FP32 intermediate buffering.       storage of the complete 𝑁 × 𝑁 Softmax matrix on chip.
+To hide the HBM transfers introduced by kernel partitioning, inde-           Figure 2(c) illustrates the token-wise dynamic quantization datap-
+pendent video frames are pipelined across the partitioned kernels.       ath integrated with matrix multiplication. Each FP32 output element
+Multiple pipeline instances are further distributed across the SLRs      is stored in a token-sized line buffer while simultaneously updating
+of an AMD Alveo U280 with dedicated HBM banks.                           the running maximum absolute value. Once all elements of the
+   The design, implementation, optimization, and evaluation were         token have been generated, the resulting scale is used to quantize
+conducted from September 2025 to August 2026. ChatGPT was used           the buffered values to INT8. The concurrent max reduction avoids
+to assist in EDA report interpretation and issue diagnosis, while        a separate maximum-value search, while the token-sized line buffer
+all hardware modifications were implemented by the authors and           limits FP32 buffering to the current token when no cross-head or
+validated using EDA tools and on-board measurements.                     cross-tile synchronization is required.
+
+2 Accelerator Architecture
+                                                                                                                 2.2       Quantization-Aware Kernel Partitioning
+2.1 Dynamic Quantization and Hierarchical                                                                      A kernel boundary terminates the on-chip dataflow and transfers
+    MSA Dataflow                                                                                               the intermediate feature map through HBM before execution con-
+As shown in Fig. 2(a), dynamic INT8 quantization is applied to the                                             tinues in the next kernel. Since the AMD Alveo U280 contains three
+linear layers, while nonlinear operations, including LayerNorm,                                                Super Logic Regions (SLRs), a large monolithic kernel may span
+Softmax, and GELU, remain in FP32. For each token, the activation                                              multiple SLRs and introduce long inter-SLR routes, as illustrated in
+scale is determined at runtime from its maximum absolute value. In                                             Fig. 3(a). Partitioning the design into smaller kernels alleviates this
+tiled or multi-head computation, the scale becomes available only                                              routing pressure, but arbitrary partitioning introduces additional
+after all partial results contributing to the token have been gener-                                           HBM write–read transfers (Fig. 3(b)).
+ated, introducing synchronization and FP32 intermediate buffering.                                                Instead, we align the partition boundaries with the inherent
+    Figure 2(b) shows the MSA dataflow and memory organization.                                                synchronization points required by dynamic quantization. The MSA
+The quantized LayerNorm output is stored in URAM and shared                                                    output scale depends on the outputs of all attention heads, while the
+by the 𝑄, 𝐾, and 𝑉 projections. Attention heads are processed                                                  FFN1 output scale depends on all output-channel tiles. As shown
+sequentially, and only the weights and intermediate features of the                                            in Fig. 3(c), the MSA and FFN1 boundaries are placed at these cross-
+current head are kept on chip. This reduces the on-chip weight                                                 head and cross-tile synchronization points, respectively.
+A Quantization-Aware Frame-Pipelined FPGA Accelerator for Video Transformers                                                                              ASP-DAC ’27, January 25–28, 2027, Tokyo, Japan
+
+
+       SLR0               SLR1                 SLR2            Kernel                                                      Kernel
+              Large Monolithic Kernel                                                                                                                  Frame 0,1 Frame 2,3 Frame 4,5 Frame 6,7
+                                                         MSA-Attn / FFN1                                               MSA-Proj / FFN2
+       Compute                               On-Chip                             Store FP32 Output Until
+        Module                                Buffer                             Token-Wise Max Is Ready                                 MSA-Attn-0    MSA-Attn MSA-Attn MSA-Attn MSA-Attn
+                    Long Cross-SLR Route
+                                                                                                                                         MSA-Attn-1    MSA-Attn MSA-Attn MSA-Attn MSA-Attn
+                                                                 One                 One     One
+
+ (a) Monolithic kernel with long inter-SLR routes               Head/                Head/ Head/                          Dynamic        MSA-Proj-0             MSA-Proj MSA-Proj MSA-Proj MSA-Proj
+
+                                                                 Tile                 Tile   Tile                        Quantization    MSA-Proj-1             MSA-Proj MSA-Proj MSA-Proj MSA-Proj
+                                                                Output              Output Output
+                                                                                                                                          FFN1-0                            FFN1      FFN1       FFN1     FFN1
+
+         Kernel A                          Kernel B                                                                                       FFN1-1                            FFN1      FFN1       FFN1     FFN1
+                                                                                                                                          FFN2-0                                      FFN2       FFN2     FFN2     FFN2
+
+                                                                                 Max Reduction                                            FFN2-1                                      FFN2       FFN2     FFN2     FFN2
+               Write                            Read
+                                                            Partial Max                             Token-Wise Max                       Hardware
+                                                                                                                                                       Cycles                         Result     Result   Result   Result
+                          HBM                                                                                                             Kernels
+                                                         On-Chip Buffer                             HBM
+    (b) Arbitrary kernel partitioning with extra HBM
+                                                        (c) Quantization-aware partitioning at cross-head and cross-tile boundaries                 (d) Frame-level scheduling with two pipeline instances
+                        transfers
+
+
+
+                                           Figure 3: Quantization-aware kernel partitioning and frame-level pipeline scheduling.
+
+
+   At each boundary, the preceding kernel writes the FP32 feature                                                    Table 1: Accuracy comparison of different quantization im-
+map and its token-wise maximum values to HBM. The following                                                          plementations.
+kernel derives the quantization scale from the stored maximum
+values and quantizes the activations before the next INT8 matrix                                                      Method                 GEMM Precision                Scale                 GELU              Top-1 Acc.
+multiplication. This avoids a second maximum-value search and,                                                        FP32                            FP32                  –                 Exact                  71.33%
+more importantly, removes the need to retain the complete FP32                                                        Static INT8                     INT8                Fixed               Exact                  68.72%
+                                                                                                                      Dynamic INT8 (SW)               INT8              Per-token             Exact                  71.19%
+intermediate feature map in on-chip memory.                                                                           Dynamic INT8 (FPGA)             INT8              Per-token          Tanh Approx.              70.19%
+
+
+2.3         Frame-Level Pipeline Scheduling
+                                                                                                                     the dynamic INT8 software model incurs only a 0.14-percentage-
+As shown in Fig. 3(d), a pipeline instance consists of four stages:
+                                                                                                                     point degradation. The FPGA implementation results in an overall
+MSA-Attention, MSA-Proj, FFN1, and FFN2, with two instances
+                                                                                                                     1.14-percentage-point degradation from the FP32 baseline. The ad-
+illustrated in the figure. Since the Spatial Encoder processes video
+                                                                                                                     ditional FPGA accuracy degradation is mainly attributed to the
+frames independently, different frames can execute concurrently
+                                                                                                                     tanh-based GELU approximation [4].
+across pipeline stages. Once a frame advances to the next stage, the
+                                                                                                                        As discussed in Section 2.2, token-wise dynamic quantization re-
+released stage can immediately process another frame. The same
+                                                                                                                     quires FP32 intermediate buffering until the scale becomes available.
+pipeline instance is reused across all 12 Spatial Encoder blocks.
+                                                                                                                     Without quantization-aware partitioning, the MSA and FFN1 out-
+    The frame-level pipeline improves steady-state throughput rather
+                                                                                                                     puts would require separate on-chip FP32 buffers. For a feature map
+than single-frame latency. It overlaps computation with the HBM
+                                                                                                                     with 𝑁 tokens and feature dimension 𝐷, the required URAM count
+transfers introduced by kernel partitioning, reducing their impact
+                                                                                                                     is ⌈𝑁 · 𝐷 · 𝐵 FP32 /(𝐷 URAM · 𝑊URAM )⌉, where 𝑁 = 197, 𝐵 FP32 = 32,
+on overall throughput.
+                                                                                                                     𝐷 URAM = 4096, and 𝑊URAM = 64. The MSA (𝐷 = 768) and FFN1
+                                                                                                                     (𝐷 = 3072) outputs therefore require 19 and 74 URAM blocks per
+3       Experimental Evaluation                                                                                      pipeline instance, respectively. Thus, six pipeline instances require
+We evaluate the proposed CPU–FPGA accelerator on Kinetics-                                                           6(19 + 74) = 558 URAM blocks, equivalent to 58.1% of the U280
+400 [5], a large-scale human action recognition benchmark with 400                                                   capacity. An isolated synthesis of one MLP kernel reduces URAM
+action classes, using ViViT-FE [1] with dynamic INT8 quantization.                                                   usage from 154 to 80 blocks, matching the predicted reduction of
+The FPGA design is implemented on an AMD Alveo U280 with                                                             74 blocks.
+8 GB HBM2 and three SLRs using Vitis HLS. We report quantiza-
+tion accuracy, memory and FPGA resource utilization, end-to-end                                                      3.2     FPGA Implementation and Pipeline Scaling
+throughput, and power, and compare the implementation with a                                                         To support pipeline scaling, the resource usage of each pipeline
+GPU baseline and prior FPGA Transformer accelerators.                                                                instance is constrained to within one-sixth of the available LUT,
+                                                                                                                     FF, DSP, BRAM, and URAM resources on the U280. Table 2 evalu-
+                                                                                                                     ates the effects of SLR placement, HBM mapping, and the number
+3.1         Quantization Accuracy and Memory                                                                         of pipeline instances. The reported end-to-end inference through-
+            Efficiency                                                                                               put includes CPU-side video preprocessing, embedding, Temporal
+Table 1 compares the accuracy of FP32, static INT8, and dynamic                                                      Encoder inference, data transfers, and FPGA Spatial Encoder ex-
+INT8 implementations in software and on FPGA. Static INT8 uses                                                       ecution. Separating two pipeline instances across SLRs improves
+offline-calibrated scales, whereas dynamic INT8 determines token-                                                    the throughput from 8.06 to 8.53 frame/s. Assigning a dedicated
+wise scales at runtime without calibration.                                                                          HBM bank to each instance further increases the throughput to 9.65
+   INT8 reduces the GEMM data size to 25% of FP32. Static INT8 in-                                                   frame/s. These results demonstrate the importance of SLR-aware
+curs a 2.61-percentage-point Top-1 accuracy degradation, whereas                                                     placement and independent HBM access for pipeline scaling.
+ASP-DAC ’27, January 25–28, 2027, Tokyo, Japan                                                                                                                                                            Luo et al.
+
+
+Table 2: Performance with different pipeline-instance counts,                                          Table 3: Performance comparison with prior work and GPU
+SLR placements, and HBM mappings.                                                                      baseline.
+
+ Pipeline Instances     SLR Placement            HBM Mapping                   Freq. (MHz)   Frame/s                                         ViTA[8] ME-ViT[7] STTM[6] GPU Baseline                          Ours
+         2                  2 on SLR0            Shared HBM[0]                    250         8.06
+                                                                                                       Platform                                Zynq            Alveo       Alveo      NVIDIA GeForce         Alveo
+         2            1 on SLR0; 1 on SLR1       Shared HBM[0]                    267         8.53
+         2            1 on SLR0; 1 on SLR1    Dedicated per instance              300         9.65
+                                                                                                                                              ZC7020           U200        U55C         RTX 5070             U280
+
+         3                 1 per SLR          Dedicated per instance              282         13.25                                         Vision Transformers                   Video Transformers
+                                                                                                       Model
+         6                 2 per SLR         Dedicated per instance              234.3        19.16
+                                                                                                                                             ViT-B/16          DeiT-B     ViViT-B         ViViT-FE         ViViT-FE
+                                                                                                                                                                          + STTM            Base             Base
+                                                                                                       Input Size                                   224 × 224                          16 × 224 × 224
+                  SLR2              SLR1              SLR0                                             Tokens                                            196                                 3136
+                                                                                Pipeline
+                                                                                Instance               Dataset                              ImageNet            N/A                     Kinetics-400
+
+                                                                   Interface     P1                    Nominal Workload (GOP)                 17.6 [3]      17.6 [3]      455.2 [1]        284.4 [1]       284.4 [1]
+
+                                                                                 P2                    Precision                              W8A8         FXP/MP‡          FP16            W8A8            W8A8
+                                                                                                       Freq. (MHz)                             150            150           121.5              –            234.3
+                                                                                 P3                    Core Power (W)                          0.88           6.5           27.4             29.56           31.57
+                                                                   HBM
+
+
+
+                                                                                                       Frame/s                                 2.75          11.99          11.22            16.86          19.16
+                                                                                 P4
+                                                                                                       Equiv. Throughput (GOp/s)†              48.4         211.02         319.21           299.69          340.57
+                                                                                 P5                    GOP denotes giga operations. ‡ FXP/MP denotes fixed-point/mixed-precision. † Equivalent throughput is calculated
+                                                                                                       as frame/s × nominal workload for image models and frame/s × nominal workload/16 for video models, where
+                                                                                 P6                    each video workload corresponds to a 16-frame clip. For STTM [6], 455.2 GOP denotes the nominal workload of the
+                                                                                                       unmerged ViViT-B model [1]; tubelet merging reduces its actual executed workload.
+
+
+
+
+Figure 4: Post-route placement of the six pipeline instances                                           enable efficient end-to-end acceleration of ViViT-FE inference on a
+on the Alveo U280.                                                                                     heterogeneous CPU–FPGA platform.
+
+                                                                                                       References
+   The design is further scaled to three and six pipeline instances,                                    [1] Anurag Arnab, Mostafa Dehghani, Georg Heigold, Chen Sun, Mario Lučić, and
+                                                                                                            Cordelia Schmid. 2021. ViViT: A Video Vision Transformer. In 2021 IEEE/CVF
+achieving the highest end-to-end throughput of 19.16 frame/s, while                                         International Conference on Computer Vision (ICCV). 6816–6826.
+the achievable frequency decreases as the number of instances in-                                       [2] Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xi-
+                                                                                                            aohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg
+creases. The final implementation instantiates six pipeline instances                                       Heigold, Sylvain Gelly, Jakob Uszkoreit, and Neil Houlsby. 2021. An Image is
+on a single Alveo U280 and operates at 234.3 MHz. It utilizes 50.48%                                        Worth 16x16 Words: Transformers for Image Recognition at Scale. In International
+of LUTs, 33.54% of FFs, 68.31% of DSPs, 68.61% of BRAMs, and                                                Conference on Learning Representations (ICLR).
+                                                                                                        [3] Kai Han, Yunhe Wang, Hanting Chen, Xinghao Chen, Jianyuan Guo, Zhenhua
+54.38% of URAMs available to the user logic. Fig. 4 shows the corre-                                        Liu, Yehui Tang, An Xiao, Chunjing Xu, Yixing Xu, Zhaohui Yang, Yiman Zhang,
+sponding post-route physical implementation.                                                                and Dacheng Tao. 2023. A Survey on Vision Transformer. IEEE Transactions on
+                                                                                                            Pattern Analysis and Machine Intelligence 45, 1 (2023), 87–110.
+                                                                                                        [4] Dan Hendrycks and Kevin Gimpel. 2016. Gaussian Error Linear Units (GELUs).
+3.3      Comparison with Prior Accelerators                                                                 arXiv preprint arXiv:1606.08415 (2016).
+                                                                                                        [5] Will Kay, Joao Carreira, Karen Simonyan, Brian Zhang, Chloe Hillier, Sudheendra
+Table 3 compares our accelerator with three prior FPGA Trans-                                               Vijayanarasimhan, Fabio Viola, Tim Green, Trevor Back, Paul Natsev, Mustafa
+former accelerators and a GPU baseline. STTM [6], the closest                                               Suleyman, and Andrew Zisserman. 2017. The Kinetics Human Action Video
+FPGA comparison, targets the spatio-temporal attention variant of                                           Dataset. arXiv:1705.06950 [cs.CV] https://arxiv.org/abs/1705.06950
+                                                                                                        [6] Hangyeol Kim and Joo-Young Kim. 2025. An Efficient FPGA Accelerator with
+ViViT and reduces computation through tubelet merging, whereas                                              Spatiotemporal Tubelet Merging for Video Transformers. In 2025 IEEE Asian
+our design targets the lower-complexity Factorised Encoder variant                                          Solid-State Circuits Conference (A-SSCC). 85–87.
+without token merging. Since the models have different nominal                                          [7] Kyle Marino, Pengmiao Zhang, and Viktor K. Prasanna. 2023. ME-ViT: A Single-
+                                                                                                            Load Memory-Efficient FPGA Accelerator for Vision Transformers. In 2023 IEEE
+workloads, we also report equivalent throughput based on their                                              30th International Conference on High Performance Computing, Data, and Analytics
+nominal model workloads. Among the compared systems, our inte-                                              (HiPC). 213–223.
+                                                                                                        [8] Shashank Nag, Gourav Datta, Souvik Kundu, Nitin Chandrachoodan, and Pe-
+grated CPU–FPGA implementation achieves the highest end-to-end                                              ter A. Beerel. 2023. ViTA: A Vision Transformer Inference Accelerator for Edge
+inference throughput of 19.16 frame/s and an equivalent through-                                            Applications. In IEEE International Symposium on Circuits and Systems (ISCAS).
+put of 340.57 GOp/s, compared with 11.22 frame/s and 319.21 GOp/s                                           1–5.
+                                                                                                        [9] Zhuoran Song, Chunyu Qi, Fangxin Liu, Naifeng Jing, and Xiaoyao Liang. 2024.
+for STTM and 16.86 frame/s and 299.69 GOp/s for the GPU baseline.                                           CMC: Video Transformer Acceleration via CODEC Assisted Matrix Condensing.
+                                                                                                            In Proceedings of the 29th ACM International Conference on Architectural Support
+                                                                                                            for Programming Languages and Operating Systems (ASPLOS). 201–215.
+4     Conclusion                                                                                       [10] Zhewei Yao, Reza Yazdani Aminabadi, Minjia Zhang, Xiaoxia Wu, Conglong
+This work presents an integrated CPU–FPGA accelerator for end-                                              Li, and Yuxiong He. 2022. ZeroQuant: Efficient and Affordable Post-Training
+                                                                                                            Quantization for Large-Scale Transformers. In Advances in Neural Information
+to-end ViViT-FE inference. By aligning kernel boundaries with                                               Processing Systems (NeurIPS). 27168–27183.
+the synchronization points of dynamic INT8 quantization, the pro-
+posed architecture reduces FP32 intermediate buffering. Frame-level
+pipelining then overlaps the HBM transfers introduced by kernel
+partitioning with computation, while multiple pipeline instances
+enable scalable multi-SLR execution. Together, these techniques
+

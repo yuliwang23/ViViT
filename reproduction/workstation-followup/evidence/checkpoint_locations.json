@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/user/undergraduate/rjchen25/share/checkpoint_114001",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  },
+  {
+    "path": "/user/undergraduate/rjchen25/share/checkpoint_mhl",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  },
+  {
+    "path": "/user/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  },
+  {
+    "path": "/users/undergraduate/rjchen25/share/checkpoint_114001",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  },
+  {
+    "path": "/users/undergraduate/rjchen25/share/checkpoint_mhl",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  },
+  {
+    "path": "/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001",
+    "exists": false,
+    "size_bytes": null,
+    "sha256": null,
+    "evidence_kind": "historical path or /user counterpart"
+  }
+]

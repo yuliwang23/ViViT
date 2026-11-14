@@ -1,0 +1,485 @@
+[
+  {
+    "archive_path": "user/undergraduate/rjchen25/environment.yml",
+    "source_path": "/user/undergraduate/rjchen25/environment.yml",
+    "size_bytes": 5652,
+    "mtime_ns": 1788021773882382236,
+    "sha256": "5f13a10350cbd1b1e1624fdd56168d3c84cf0f2761e6235ac3c6bfd23538ddf6"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/LICENSE",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/LICENSE",
+    "size_bytes": 11358,
+    "mtime_ns": 1772586475985283285,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/README.md",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/README.md",
+    "size_bytes": 12144,
+    "mtime_ns": 1772586475986283285,
+    "sha256": "9d83cf7e7661087cebc6e27ef89b35e65865ec2503a3aa162e59fd99d1384b99"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log",
+    "size_bytes": 207654,
+    "mtime_ns": 1773323076322063028,
+    "sha256": "f85711d6ee1dd32d30dd8d307e931d153d3e380953646dbb52048a7b2fb3e0b5"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_1.log",
+    "size_bytes": 77736,
+    "mtime_ns": 1773507198608830691,
+    "sha256": "2b74e9c4fd79a9240d6aa49ec2218b9ae88f315b3d7a0d9c6dff95de5163a7fd"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/record/train_0314_2.log",
+    "size_bytes": 221947,
+    "mtime_ns": 1773679691590355590,
+    "sha256": "2dcef2be2612f4037ceacf29b5d25f3feacfaf38f0613a2d8f007796f4042653"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_1.log",
+    "size_bytes": 202771,
+    "mtime_ns": 1773747630597796652,
+    "sha256": "ba48d57530172654101915ccbc608a591e8ccb5fb81e80c62356320e64a1efa5"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/record/train_0317_2.log",
+    "size_bytes": 174520,
+    "mtime_ns": 1774209165178988687,
+    "sha256": "fe2fa93d4b69dd465c44bce0b95988e06816f52a128f1b0a35260ee2e91af809"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586475996283288,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/app.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/app.py",
+    "size_bytes": 3901,
+    "mtime_ns": 1772586475996283288,
+    "sha256": "b5f497a55165effebf04e3e72f22ee7144316096e91145b11d0fdedc52a073c8"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586475996283288,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/debug_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/debug_utils.py",
+    "size_bytes": 11702,
+    "mtime_ns": 1772586475998283288,
+    "sha256": "f0a4d6967ac07e0b183472dd24893cd18a4f7187176f29e52045275cb815b5f2"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/video_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/common_lib/video_utils.py",
+    "size_bytes": 1353,
+    "mtime_ns": 1772586475999283288,
+    "sha256": "ecee3ea4ea945b8b38729d91eb67a62b3ff41c8b319defa22bfdf65ca8afc492"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/main.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/main.py",
+    "size_bytes": 3057,
+    "mtime_ns": 1773748573995961944,
+    "sha256": "543aaddd1a2162211a982a9ed3d2edfbab2be0ac320a513ec3975ba8673812c2"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476121283310,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476121283310,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/base_model.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/base_model.py",
+    "size_bytes": 7033,
+    "mtime_ns": 1772586476122283310,
+    "sha256": "b0ff777aa3e9d1f612bfc98a16241a447edd9331b7ab2495b564363975f8ff00"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/classification_model.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/classification_model.py",
+    "size_bytes": 8160,
+    "mtime_ns": 1773564171932856684,
+    "sha256": "04336f61668c392ca7371fb1284f0bc141baef77b9581a9a68b7d8814e76a9cc"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/model_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/model_utils.py",
+    "size_bytes": 38424,
+    "mtime_ns": 1772586476123283310,
+    "sha256": "e813bcfa0fc44b416f21cdabc78cb26e3f3b1ca5e5e685701ef955b5c247ef95"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/multilabel_classification_model.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/base_models/multilabel_classification_model.py",
+    "size_bytes": 8638,
+    "mtime_ns": 1772586476123283310,
+    "sha256": "bf9cc4c2c9855dcbe407e914e802a41eaf4dec9a1c228ef58025db5f0a92e366"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476123283310,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/attention_layers.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/attention_layers.py",
+    "size_bytes": 28795,
+    "mtime_ns": 1772586476124283311,
+    "sha256": "a1637a0ef40d558b108c1b4094cf6b78ebe61401c7a8ed5f6f08859d9d326975"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/nn_layers.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/model_lib/layers/nn_layers.py",
+    "size_bytes": 8701,
+    "mtime_ns": 1772586476124283311,
+    "sha256": "c6404a39b0539836be5daf9eb886d59c20e5d5d245b2f6bd3425777cbbea8468"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476125283311,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476145283314,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/vit.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/vit.py",
+    "size_bytes": 22233,
+    "mtime_ns": 1772586476195283323,
+    "sha256": "07eae77b09daa449a22d302d7245268aa875178fe1a47c97d4f19b0f2a159f07"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/README.md",
+    "size_bytes": 5440,
+    "mtime_ns": 1772586476316283345,
+    "sha256": "73c936687d4bfabf380da00ba540deb1f2d1ca7a09d1d58fa3dfedca54bc2532"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476316283345,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476317283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476317283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/epic_kitchens/vivit_large_factorised_encoder.py",
+    "size_bytes": 6824,
+    "mtime_ns": 1772586476317283346,
+    "sha256": "72a1fea9220ab75fa02863de9d6ab116a7b383a99ed47e445eb27f44e6cebc0b"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476317283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/my_config.py",
+    "size_bytes": 8308,
+    "mtime_ns": 1773501247175103333,
+    "sha256": "ad4001b29dc51b5ba26caef86566699935016e42a8aa0ff551cd3b6951fb5b0b"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py",
+    "size_bytes": 6657,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "dac5466d51318d284f6b26a8af7c22b4d350c2b18b05873150de51785d4d053a"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_base_k400.py",
+    "size_bytes": 6094,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "1c7eeb54f3f80cff9abed5bc654bb0ca8fbbb8ff89c10a4df4fb13157baa0818"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics400/vivit_large_factorised_encoder.py",
+    "size_bytes": 6522,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "7e2f82da2204e963c14ec6620ddb07368bfea8309879dd4c91a703528b1f87a7"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/kinetics600/vivit_large_factorised_encoder.py",
+    "size_bytes": 6533,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "cb30721aa06eacde74863649f0dc284b5aefb923dd18012f41b66878bd788de5"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/configs/something_something_v2/vivit_large_factorised_encoder.py",
+    "size_bytes": 6705,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "e288ec5f3d36e28f4a1c056e6bcf01c0bf4926bd8f275919d57eb33bf923e5ca"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/file_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/file_utils.py",
+    "size_bytes": 3293,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "95148c09b213d6629a79441bedffad5be5e25b4a03ea3a27450a84325dc2606e"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/tests/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/tests/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/tests/test_video_tfrecord_dataset.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/tests/test_video_tfrecord_dataset.py",
+    "size_bytes": 3846,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "5bcadf2e0fd62bb7cad3ab6dd6ac9d698400edc717eff3a361c2690d41649d22"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/video_tfrecord_dataset.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/data/video_tfrecord_dataset.py",
+    "size_bytes": 20467,
+    "mtime_ns": 1772586476318283346,
+    "sha256": "f8d95d09177302579f9aa8672104f0b031c1f51d0c70e4ff04d615c5f9d25d79"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/evaluation_lib.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/evaluation_lib.py",
+    "size_bytes": 10154,
+    "mtime_ns": 1772586476319283346,
+    "sha256": "63a7b268d1cf8dc1542db176408a17865985c8810fa3a3c72f9ef7a9c737ff31"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/inf_log/inf_0309_2.log",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/inf_log/inf_0309_2.log",
+    "size_bytes": 2655,
+    "mtime_ns": 1773501247256103041,
+    "sha256": "78dac5aaf82c7bdbe8e72f3a2294b9839c9ff168a0cfac5e1911db1beff0cb8c"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/main.py",
+    "size_bytes": 1818,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "9fae462b2975678e45224fde9200a565d034707ec011e49da3d1c466172c58da"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model.py",
+    "size_bytes": 38029,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "9c710d913383e9f9fa89c477f0650324af24c50d936df5ddac61ec05392d291c"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/model_utils.py",
+    "size_bytes": 28781,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "54155dcad7fd6fe45b9573c676cb99699e3fa52529e26d765894c79c64a4b479"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py",
+    "size_bytes": 20591,
+    "mtime_ns": 1773501247256103041,
+    "sha256": "37c36cfac9ecb1b409461edbb0ab777fb699e7dd9a55624ab605adc54e8fef2b"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/requirements.txt",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/requirements.txt",
+    "size_bytes": 64,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "a5b85927a81bc64610aae327abc47a18c61a32ec74c09240218cf350c660baea"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py",
+    "size_bytes": 7777,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "68d4f11088eeb6d0736212f6edce0339f6ed0338ff663842650a24b50232cc55"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py",
+    "size_bytes": 20579,
+    "mtime_ns": 1773501247256103041,
+    "sha256": "c265e88b18d35f4ff38e0910748a15938a27e7891ea55fdee1c59a30c21e251c"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/__init__.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/__init__.py",
+    "size_bytes": 0,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_metrics.py",
+    "size_bytes": 4136,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "af8adc1c476e2424a4e48f39646784386c37cde5b7b24dee11a19b0260b6df7d"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/tests/test_vivit_trainer.py",
+    "size_bytes": 9832,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "8b96e7557109b5831168eb5e6cdb82edbdb676320a76df0faf3720c5281cb9de"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/train_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/train_utils.py",
+    "size_bytes": 16157,
+    "mtime_ns": 1772586476378283357,
+    "sha256": "784805474255a2a51cf5d78925f1be772fc0317638fe0ddce7ac94ab236861f0"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/trainer.py",
+    "size_bytes": 15865,
+    "mtime_ns": 1772586476379283357,
+    "sha256": "85d50e7686d7fb1feb948c93bcc41cb09469ec5b72ebef134e2d52b1805c8895"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/lr_schedules.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/lr_schedules.py",
+    "size_bytes": 12784,
+    "mtime_ns": 1772586476391283359,
+    "sha256": "956a3851be335413f83d132b962d455fb5fa4e7683a0e8663084cbe36f890de9"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/optimizers.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/optimizers.py",
+    "size_bytes": 13624,
+    "mtime_ns": 1772586476391283359,
+    "sha256": "e1b0b2a66b04ff25b4c5a1f9009845d44cbbdd77585acc087d5605fa82cc051b"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/pretrain_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/pretrain_utils.py",
+    "size_bytes": 13837,
+    "mtime_ns": 1772586476391283359,
+    "sha256": "c920af8e6263672d07d91ab60f91a175da28bf93d9e358b26ba75c878e3ac44d"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer.py",
+    "size_bytes": 22095,
+    "mtime_ns": 1773680131847601657,
+    "sha256": "5d442889b1416bd80f02d1152994e6b66342e55324936462ac772f7031ef4c9e"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer_v2.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/ricky_trainer_v2.py",
+    "size_bytes": 23528,
+    "mtime_ns": 1773563756860843778,
+    "sha256": "9029de0ea228cf68110a0f599badddae9b0a1a6d324b416d28bdd12b8d77befc"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/train_utils.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/train_utils.py",
+    "size_bytes": 46436,
+    "mtime_ns": 1772586476391283359,
+    "sha256": "796379ccea66baf4de569e0ad5bf77d7c06280b277e3bf14be490f236260bb84"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/trainers.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/trainers.py",
+    "size_bytes": 1806,
+    "mtime_ns": 1773501247271102987,
+    "sha256": "ea8fc614e26b010a3cc2c410123fcf6c20f7255b6b8c7a1237550be7bc26d9e4"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/setup.py",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/setup.py",
+    "size_bytes": 3368,
+    "mtime_ns": 1772586476393283360,
+    "sha256": "0eb6c61eecda67b6aaa9cd5431e68779260e49266ea16997fc50d634c7ffb843"
+  },
+  {
+    "archive_path": "user/undergraduate/rjchen25/scenic-vivit/simclr/LICENSE",
+    "source_path": "/user/undergraduate/rjchen25/scenic-vivit/simclr/LICENSE",
+    "size_bytes": 11357,
+    "mtime_ns": 1773058852882583932,
+    "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+    "archive_path": "user/undergraduate/wfching25/HIP_Fusion/paper/concise_report_20260928/asp_reference.txt",
+    "source_path": "/user/undergraduate/wfching25/HIP_Fusion/paper/concise_report_20260928/asp_reference.txt",
+    "size_bytes": 45680,
+    "mtime_ns": 1790538013482419990,
+    "sha256": "a200a06e2abc61d29d0b81722ac6c2fd172dcf11b7972d29a57b59b07f85f07c"
+  }
+]

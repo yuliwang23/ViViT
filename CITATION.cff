@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this project in your research, please cite the accompanying paper."
+type: software
+title: "A Quantization-Aware Frame-Pipelined FPGA Accelerator for Video Transformers"
+authors:
+  - family-names: Luo
+    given-names: Min-Hua
+  - family-names: Wang
+    given-names: Yu-Li
+  - family-names: Wang
+    given-names: Ding-Ting
+  - family-names: Chen
+    given-names: Ruei-Jhuo
+  - family-names: Huang
+    given-names: Chih-Tsun
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "A Quantization-Aware Frame-Pipelined FPGA Accelerator for Video Transformers"
+  authors:
+    - family-names: Luo
+      given-names: Min-Hua
+    - family-names: Wang
+      given-names: Yu-Li
+    - family-names: Wang
+      given-names: Ding-Ting
+    - family-names: Chen
+      given-names: Ruei-Jhuo
+    - family-names: Huang
+      given-names: Chih-Tsun
+  year: 2027
+  collection-title: "ASP-DAC '27"
+  doi: "10.1145/3840404.3857826"
+  isbn: "979-8-4007-2923-2"

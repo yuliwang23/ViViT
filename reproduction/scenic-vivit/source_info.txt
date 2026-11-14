@@ -1,0 +1,20 @@
+Collected at (UTC): 2026-11-14T21:00:18.163937+00:00
+Source repository: /user/undergraduate/rjchen25/scenic-vivit
+Environment source: /user/undergraduate/rjchen25/environment.yml (archive root environment.yml)
+Origin: https://github.com/rickyC3/scenic-vivit.git
+Branch: main
+Full commit: 8b3507090b52c182d5928103b7941415a8d5d8c8
+
+v3 config: inline main(), lines 508-535, retained verbatim in the script.
+Model: vivit_classification, factorized_encoder, hidden_size 768; spatial/temporal 12 layers, 12 heads, MLP 3072; patches (16,16,2), 400 classes, float32. CLI defaults: 32 frames, 224 pixels. No independent config file is imported by v3.
+v2 config: scenic/projects/vivit/configs/kinetics400/vivit_base_factorised_encoder.py (included).
+Dependencies: recursively collected repository-local Python imports using AST, including function-local imports and package __init__.py files. External installed libraries are not copied. dependency_manifest.json records local import edges. This is source collection, not a verified runnable environment.
+
+Checkpoint: inf_log/inf_0309_2.log lines 17-19 reports successful restore of legacy Flax checkpoint /users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001. Filename indicates step 114001; training provenance and original download are not proven. v2 points to /users/undergraduate/rjchen25/share/checkpoint_mhl. /users is absent in this environment; current /user source has no train directory and share/download are empty. No checkpoint included.
+Official Model Zoo URLs in README are reference information ONLY, not verified origins of the checkpoint used.
+
+Export verification: v3 prepares model batch and computes logits, then softmax and CSV predictions; no raw-logits or encoder-input serialization found in v2/v3/model. No dedicated export script identified. Model input batch is not automatically an internal encoder input. Existing sample artifact search scope: full source repository excluding .git; tensor extensions and logits/encoder_input filenames. Candidates: []. No verified sample ID available; no sample generated.
+
+Environment: environment.yml records vivit_4, Python 3.12.12, JAX/jaxlib 0.9.0.1, Flax 0.12.3, CUDA12 JAX plugin, Scenic 0.0.1. Its prefix is /user/undergraduate/rjchen25/miniconda3/envs/vivit_4, which is absent; only envs/vivit is present. YAML is historical evidence, not proof of the environment used for the log. No environment executed or copied. v3 imports ffmpeg; the YAML does not list ffmpeg-python, so dependency completeness is unverified.
+
+Git evidence: source_git_status.txt is git status --short; source_local_changes.patch is git diff HEAD --binary, unfiltered (includes tracked bytecode changes/deletions). Git diff does not include untracked file contents. No .git directory, checkpoints, datasets or Conda environments are packaged. Source files were read only; Git optional locks disabled. Source author license headers and repository license files retained.

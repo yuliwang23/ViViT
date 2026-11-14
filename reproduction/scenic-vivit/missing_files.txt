@@ -1,0 +1,5 @@
+既有原始 logits 檔：未找到；sample ID 無法確認。
+既有 encoder 輸入檔：未找到；sample ID 無法確認。
+實際 checkpoint 二進位檔未找到（依要求不打包）。
+checkpoint 原始下載 URL、下載紀錄與雜湊：未能查證。
+v3 獨立 config 檔：不適用；設定內嵌於 run_inference_batch_v3.py 的 main()。

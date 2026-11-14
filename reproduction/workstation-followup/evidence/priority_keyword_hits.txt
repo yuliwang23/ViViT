@@ -1,0 +1,46 @@
+/user/undergraduate/rjchen25/scenic-vivit/simclr/README.md:17:We opensourced total 65 pretrained models here, corresponding to those in Table 1 of the <a href="https://arxiv.org/abs/2006.10029">SimCLRv2</a> paper:
+/user/undergraduate/rjchen25/scenic-vivit/record/train_0309_1.log:479:I0309 20:23:36.345527 131305658287936 checkpoints.py:1108] Restoring legacy Flax checkpoint from /user/undergraduate/rjchen25/share/checkpoint_114001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/train_lib/transfer/transfer_trainer.py:240:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/svvit/inference.py:103:  capture_intermediates = lambda mdl, _: mdl.name == 'pre_logits'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/svvit/inference.py:110:      capture_intermediates=capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/svvit/transfer_trainer.py:243:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/adatape/adatape_vit/adatape_trainer.py:247:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/adatape/adatape_vit/adatape_trainer.py:303:  def get_representation(inputs, variables, training, capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/adatape/adatape_vit/adatape_trainer.py:309:        capture_intermediates=capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/adatape/adatape_vit/adatape_trainer.py:335:          capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/pondernet/pondernet_trainer.py:257:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/pondernet/pondernet_trainer.py:316:  def get_representation(inputs, variables, training, capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/pondernet/pondernet_trainer.py:322:        capture_intermediates=capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/pondernet/pondernet_trainer.py:349:          capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/universal_transformer/trainer.py:256:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/universal_transformer/trainer.py:312:  def get_representation(inputs, variables, training, capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/universal_transformer/trainer.py:318:        capture_intermediates=capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/universal_transformer/trainer.py:344:          capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/bert/trainer.py:232:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/plainvit/trainer.py:294:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/polyvit/trainer.py:308:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/big_vision/datasets/imagenet/class_names.py:686:    'mantis shrimp', 'squilla', 'isopod', 'woodlouse', 'pill bug', 'sow bug',
+/user/undergraduate/rjchen25/scenic-vivit/big_vision/datasets/imagenet/class_names.py:1005:    'piglet', 'sucking pig', 'porker', 'boar', 'sow', 'razorback', 'wild boar',
+/user/undergraduate/rjchen25/scenic-vivit/big_vision/datasets/imagenet/class_names.py:3964:    'tall goldenrod', 'zigzag goldenrod', 'sow thistle', 'milkweed', 'stevia',
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/clip/model.py:177:       np.save(f, params)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/clip/README.md:51:  np.save(f, params)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/baselines/detr/tests/test_model.py:140:        capture_intermediates=lambda mdl, _: mdl.name == 'attn_weights')
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/tasseo/inference.py:103:  capture_intermediates = lambda mdl, _: mdl.name == 'pre_logits'
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/tasseo/inference.py:110:      capture_intermediates=capture_intermediates,
+/user/undergraduate/rjchen25/scenic-vivit/big_vision/utils.py:144:  # Support loading both single-array files (np.save) and zips (np.savez).
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/tasseo/transfer_trainer.py:243:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/big_vision/evaluators/proj/givt/save_predictions.py:113:    np.savez_compressed(io_buffer, **{k: v for k, v in names_and_vals})
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v2.py:120:checkpoint_dir = r"/users/undergraduate/rjchen25/share/checkpoint_mhl"
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/qwix_quantization.py:563:  --checkpoint_path=/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001 \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/trainer.py:326:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/trainer_multimodal.py:395:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer_multimodal.py:291:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/av_mae/transfer_trainer.py:253:      capture_intermediates=filter_rep,
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/gerald/prepare_ald_codes.py:106:    np.save(f, ald_codes)
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/run_inference_batch_v3.py:562:  --checkpoint_path=/users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001 \
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/vivit/inf_log/inf_0309_2.log:17:I0310 23:47:40.934687 140024211535040 checkpoints.py:1108] Restoring legacy Flax checkpoint from /users/undergraduate/rjchen25/scenic-vivit/train/train_0301_5/checkpoint_114001
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/owl_vit/configs/owl_v2_clip_l14.py:20:    # https://arxiv.org/abs/2306.09683 Table 1 row 12:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/owl_vit/configs/owl_v2_clip_l14.py:22:    # https://arxiv.org/abs/2306.09683 Table 1 row 15:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/owl_vit/configs/owl_v2_clip_b16.py:21:    # https://arxiv.org/abs/2306.09683 Table 1 row 11:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/owl_vit/configs/owl_v2_clip_b16.py:23:    # https://arxiv.org/abs/2306.09683 Table 1 row 14:
+/user/undergraduate/rjchen25/scenic-vivit/scenic/projects/owl_vit/clip/model.py:166:       np.save(f, params)
