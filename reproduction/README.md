@@ -31,7 +31,9 @@ v3 defines its config in `main()`. It uses `vivit_classification`, `factorized_e
 
 `environment.yml` records Python 3.12.12, JAX/jaxlib 0.9.0.1, Flax 0.12.3 and CUDA 12 JAX packages in the `vivit_4` environment.
 
-The supplied inference log records loading `checkpoint_114001` from the historical `train/train_0301_5` directory and extracting parameters and model state. The model-zoo table in the upstream ViViT README lists the official Kinetics-400 ViViT-B/16x2 FE checkpoint reference.
+<!-->
+The supplied inference log records loading `checkpoint_3596490` from the historical `scenic-vivit/scenic/projects/vivit/log/train_0312_2.log` directory and extracting parameters and model state.
+-->
 
 ## Follow-up workstation evidence
 

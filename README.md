@@ -46,7 +46,17 @@ The host consumes precomputed encoder-input tensors. A workstation Scenic snapsh
 
 The host pairs reference logits and encoder-block inputs by sample ID, reads the reference into `float label[400]`, and compares its argmax with that of `vivit_out[400]`. A match increments `success_cnt`. The printed success rate is the argmax agreement rate between the FPGA-accelerated application's output and the FP32 reference logits. For mismatches only, the host also computes MAE as `mean(abs(label[i] - vivit_out[i]))` across 400 logits.
 
+<!--
 The collected [Scenic inference sources](reproduction/README.md) compute FP32 logits and save prediction CSVs. The snapshot records origin `rickyC3/scenic-vivit`, base commit `8b3507090b52c182d5928103b7941415a8d5d8c8` and local modifications. Its historical log records restoration of `checkpoint_114001`.
+-->
+
+Reference logits and encoder-block inputs are exported using an external JAX model. The export script is located at /params/run_inference_batch_v4.py. It captures intermediate outputs between layers as well as the final model output.
+
+The mapping between label and output num is provided in /params/kinetics_400_labels.
+
+Model checkpoint source: [checkpoint](https://drive.google.com/drive/folders/14oV6RDzJcmj4frSy8MZwpSYwaepwpstp?usp=sharing)
+
+
 
 Kinetics-400 Top-1 accuracy requires evaluation against ground-truth labels. The collected FP32 inference script includes prediction and accuracy-summary code. The host agreement rate measures agreement with FP32 logits.
 
